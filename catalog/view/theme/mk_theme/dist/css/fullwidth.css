@@ -34,11 +34,15 @@ footer { margin-top: 64px; }
 /* Product cards (reference: rounded image box, corner-tab badge, start-aligned text, full-width pill button) */
 .product-img,
 .product-img img { border: 0; border-radius: 16px; }
-.product .labels { top: 0; border-start-end-radius: 16px; overflow: hidden; }
-html[dir=rtl] .product .labels { right: 0; }
-html[dir=ltr] .product .labels { left: 0; }
-.product .pro-label { margin-bottom: 4px; border-radius: 0 0 0 8px; font-size: 12px; font-weight: 700; line-height: 27px; }
+.product .labels { top: 0; }
+html[dir=rtl] .product .labels { right: 0; align-items: flex-end; }
+html[dir=ltr] .product .labels { left: 0; align-items: flex-start; }
+/* badge sits on the image corner: the first one follows the image's 16px corner, the rest are tabs */
+.product .pro-label { margin-bottom: 4px; font-size: 12px; font-weight: 700; line-height: 27px; }
+html[dir=rtl] .product .pro-label { border-radius: 0 0 0 8px; }
 html[dir=ltr] .product .pro-label { border-radius: 0 0 8px 0; }
+html[dir=rtl] .product .pro-label:first-child { border-radius: 0 16px 0 8px; }
+html[dir=ltr] .product .pro-label:first-child { border-radius: 16px 0 8px 0; }
 .product .pro-info { text-align: start; }
 .product .pro-name { font-size: 16px; font-weight: 500; text-align: start; margin: 14px 0 6px; }
 .product .prices { justify-content: flex-start; font-size: 16px; }
@@ -46,9 +50,13 @@ html[dir=ltr] .product .pro-label { border-radius: 0 0 8px 0; }
 .product .tool:hover { background: #fff; color: var(--primary-color); }
 @media (max-width: 767px) { .product .tool { width: 100%; height: 36px; font-size: 13px; } }
 
-/* Slider arrows: 40px circles (reference pd-nav) */
-.products-slider .swiper-btn { width: 40px; height: 40px; border: 1px solid var(--primary-color); border-radius: 50%; background: #fff; color: var(--primary-color); font-size: 16px; align-items: center; justify-content: center; }
-@media (min-width: 1221px) { .products-slider .swiper-btn { display: flex; } }
+/* Slider arrows: 40px circles in the heading row, right after the title (reference pd-nav); moved there by section-nav.js */
+.sec-head .sec-viewall { margin-inline-start: auto; }
+.sec-nav { display: flex; gap: 16px; }
+.sec-nav .swiper-btn { position: static; transform: none; margin: 0; width: 40px; height: 40px; border: 1px solid var(--primary-color); border-radius: 50%; background: #fff; color: var(--primary-color); font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.sec-nav .swiper-btn::after { display: none; }
+.sec-nav .swiper-btn:hover { background: var(--primary-color); color: #fff; }
+.sec-nav .swiper-btn .lnr { line-height: 1; }
 
 /* Forms, buttons, panels: rounded like the reference */
 .form-control { border-radius: 10px; box-shadow: none; }
@@ -91,7 +99,58 @@ html[dir=ltr] .product .pro-label { border-radius: 0 0 8px 0; }
 .qty-div .qty { border-radius: 9999px; }
 
 /* Section heading row inside the container: title at start, "view all" at end (reference pd-showcase head) */
-.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.sec-head { display: flex; align-items: center; justify-content: flex-start; gap: 16px; margin-bottom: 24px; }
 .sec-head .sec-title { margin: 0; }
 .sec-viewall { font-size: 14px; color: var(--text-color); text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
 .sec-viewall:hover { color: var(--secondery-color); }
+
+/* Hero slider: no arrows, line pagination at the bottom corner (reference: 60x6 active, 16x6 others, 64px in, 48px up) */
+.main-slider .swiper-btn { display: none !important; }
+.main-slider .swiper-pagination { display: flex; gap: 8px; width: auto; left: auto; right: auto; bottom: 48px; inset-inline-end: 64px; z-index: 2; }
+.main-slider .swiper-pagination .swiper-pagination-bullet { width: 16px; height: 6px; margin: 0 !important; border-radius: 9999px; background: #fff; opacity: .45; transition: width .3s, opacity .3s; }
+.main-slider .swiper-pagination .swiper-pagination-bullet-active { width: 60px; opacity: 1; }
+@media (max-width: 767px) { .main-slider .swiper-pagination { bottom: 16px; inset-inline-end: 16px; } }
+
+/* Header: icons vertically centred with their text (Tajawal sits high in its line box) */
+.contact-link, .mo-cart-icon { align-items: center; gap: 6px; }
+.contact-link .lnr, .mo-cart-icon .lnr { display: block; line-height: 1; }
+.contact-link .contact-text, .mo-cart-icon .mo-text { line-height: 1; padding-top: 3px; }
+.feat-icon { line-height: 1; }
+.feat-text { line-height: 1.2; padding-top: 3px; }
+.mo-cart-icon .mo-count { display: flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 2px 5px 0; line-height: 1; border-radius: 9999px; }
+
+/* Footer: compact rows inside the container (reference store-footer): about + 3 columns, then a strip with
+   commercial register / VAT and all payment icons in one row. Client's black and white kept. */
+footer { padding-top: 48px; }
+footer .footer .row { margin: 0; display: grid; grid-template-columns: 1.3fr 1fr 1fr 1.3fr; column-gap: 40px; row-gap: 0; grid-template-rows: auto 1fr auto; align-items: start; }
+footer .footer .row::before, footer .footer .row::after { display: none; }
+footer .footer .row > [class*="col-"] { width: auto; float: none; padding: 0; grid-row: 1 / span 2; }
+footer .footer .row > .col-md-4:first-child, footer .footer-about { display: contents; }
+footer .footer-logo { grid-column: 1; grid-row: 1; max-width: 180px; margin-bottom: 16px; }
+footer .footer-text { grid-column: 1; grid-row: 2; margin: 0; font-size: 13px; line-height: 1.8; opacity: .8; }
+footer .business-verification { grid-row: 3; margin: 32px 0 0 !important; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; gap: 10px; }
+footer div.business-verification { grid-column: 1; }
+/* strip line runs unbroken across the column gaps */
+footer .business-verification { margin-inline-end: -40px !important; padding-inline-end: 40px; }
+footer a.business-verification { grid-column: 2; }
+footer .payment-methods-grid { grid-column: 3 / 5; grid-row: 3; margin: 32px 0 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; width: auto; max-width: none !important; }
+footer .payment-method-item { width: 56px; height: 36px; padding: 4px; border-radius: 8px; background: #fff; display: flex; align-items: center; justify-content: center; }
+footer .payment-method-item img { max-width: 100%; max-height: 100%; object-fit: contain; }
+footer .foot-head { font-size: 15px; margin-bottom: 16px; }
+footer .foot-li { margin-bottom: 8px; }
+footer .foot-a { font-size: 13px; opacity: .8; }
+footer .foot-a:hover { opacity: 1; }
+footer .news-input-cont, footer .news-input { border-radius: 9999px; }
+footer .news-btn { border-radius: 9999px; margin-top: 12px; }
+footer .social { border-radius: 50%; }
+footer .whats { border-radius: 9999px; }
+footer .social-cont { margin-top: 24px; }
+footer .last-footer { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.12); }
+@media (max-width: 991px) {
+  footer .footer .row { grid-template-columns: 1fr 1fr; column-gap: 24px; }
+  footer .footer .row > [class*="col-"] { grid-row: auto; margin-top: 24px; }
+  footer .footer-logo, footer .footer-text { grid-column: 1 / -1; grid-row: auto; }
+  footer div.business-verification, footer a.business-verification { grid-row: auto;  margin-inline-end: 0 !important; padding-inline-end: 0; }
+  footer .payment-methods-grid { grid-column: 1 / -1; grid-row: auto; justify-content: flex-start; }
+  footer .row > .col-md-4.col-sm-6 { grid-column: 1 / -1; }
+}
