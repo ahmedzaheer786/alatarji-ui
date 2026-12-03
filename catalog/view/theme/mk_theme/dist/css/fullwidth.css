@@ -67,6 +67,8 @@ html[dir=ltr] .product .pro-label:first-child { border-radius: 16px 0 8px 0; }
 .panel, .acc-aside { border-radius: 16px; overflow: hidden; }
 .acc-aside .aside-head { border-radius: 16px 16px 0 0; }
 .main-img, .main-img .fancy-link, .thumbs-imgs img { border-radius: 16px; }
+/* product page gallery: no black border on hover (theme darkens it) */
+.main-img .fancy-link:hover, .thumb-img .thumb-link:hover { border-color: #e6e6e6; }
 
 /* Product card video (reference: video fills the image, small rounded thumbnail in the corner) */
 .product-img { position: relative; }
