@@ -1,0 +1,33 @@
+.intl-tel-input {
+    display: block;
+    direction: ltr;
+}
+
+.intl-tel-input.allow-dropdown input,
+.intl-tel-input.allow-dropdown input[type=tel],
+.intl-tel-input.allow-dropdown input[type=text],
+.intl-tel-input.separate-dial-code input,
+.intl-tel-input.separate-dial-code input[type=tel],
+.intl-tel-input.separate-dial-code input[type=text] {
+    padding-left: 60px;
+}
+
+.iti-flag {
+    background-image: url('flags.png');
+}
+
+.intl-tel-input .country-list {
+    left: 0;
+}
+
+.selected-flag, .intl-tel-input .selected-flag, .intl-tel-input.allow-dropdown .selected-flag, .intl-tel-input.separate-dial-code .selected-flag {
+    width: 55px;
+    padding-left: 15px;
+
+}
+.intl-tel-input.allow-dropdown .flag-container:hover .selected-flag {
+    background-color: transparent;
+}
+.flag-container .selected-flag:focus {
+    outline: 0;
+}
