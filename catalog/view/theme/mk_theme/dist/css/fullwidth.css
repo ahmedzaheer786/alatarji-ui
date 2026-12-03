@@ -1,25 +1,97 @@
-/* Full-width layout, client request (reference: almajed4oud.com).
-   Loaded after main.css. Homepage only for now; link it on every page when inner pages are done. */
+/* Layout and look copied from the reference (almajed4oud.com); client branding (logo, colors, font) unchanged.
+   Loaded after main.css on every page. */
 
-/* Wider content area: less empty space at the sides */
+/* Content area, measured on almajed4oud.com at 1440px: 1280px max, 10px side padding */
 @media (min-width: 1200px) {
-  .container { width: 100%; max-width: 1600px; padding: 0 40px; }
+  .container { width: 100%; max-width: 1280px; padding: 0 10px; }
 }
 
-/* Hero slider and banners: edge to edge */
-.main-slider-sec > .container,
-.banners-sec > .container { width: 100%; max-width: none; padding: 0; }
+/* Section rhythm and titles (reference: 64px between sections, 30px bold start-aligned titles) */
+.products-slider-sec { margin-top: 64px; }
+footer { margin-top: 64px; }
+.sec-title { font-size: 30px; line-height: 1.25; text-align: start; }
+
+/* Hero slider: edge to edge, square corners (as reference) */
+.main-slider-sec > .container { width: 100%; max-width: none; padding: 0; }
 .main-slider { margin-top: 0; }
 .main-slider .slider-img img { width: 100%; height: auto; display: block; }
 
-.banners-sec .row { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+/* Banner tiles: inside the container, 2 per row, 24px gap, 16px corners (reference cats-banner: 618x348, r16) */
+.banners-sec .row { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .banners-sec .row::before,
 .banners-sec .row::after { display: none; }
 .banners-sec .row > [class*="col-"] { width: auto; float: none; padding: 0; }
-.banners-sec .banner { margin: 0; }
+.banners-sec .banner { margin: 0; border-radius: 16px; }
 .banners-sec .banner img { display: block; }
-.banners-sec { margin-top: 6px; }
+.banners-sec { margin-top: 24px; }
+.products-slider-sec ~ .banners-sec { margin-top: 64px; }
 
 @media (max-width: 767px) {
-  .banners-sec .row { grid-template-columns: 1fr; }
+  .banners-sec .row { grid-template-columns: 1fr; gap: 12px; }
+  .banners-sec .banner { border-radius: 12px; }
 }
+
+/* Product cards (reference: rounded image box, corner-tab badge, start-aligned text, full-width pill button) */
+.product-img,
+.product-img img { border: 0; border-radius: 16px; }
+.product .labels { top: 0; border-start-end-radius: 16px; overflow: hidden; }
+html[dir=rtl] .product .labels { right: 0; }
+html[dir=ltr] .product .labels { left: 0; }
+.product .pro-label { margin-bottom: 4px; border-radius: 0 0 0 8px; font-size: 12px; font-weight: 700; line-height: 27px; }
+html[dir=ltr] .product .pro-label { border-radius: 0 0 8px 0; }
+.product .pro-info { text-align: start; }
+.product .pro-name { font-size: 16px; font-weight: 500; text-align: start; margin: 14px 0 6px; }
+.product .prices { justify-content: flex-start; font-size: 16px; }
+.product .tool { width: 100%; height: 40px; font-size: 14px; font-weight: 600; background: var(--primary-color); color: #fff; border-color: var(--primary-color); border-radius: 9999px; }
+.product .tool:hover { background: #fff; color: var(--primary-color); }
+@media (max-width: 767px) { .product .tool { width: 100%; height: 36px; font-size: 13px; } }
+
+/* Slider arrows: 40px circles (reference pd-nav) */
+.products-slider .swiper-btn { width: 40px; height: 40px; border: 1px solid var(--primary-color); border-radius: 50%; background: #fff; color: var(--primary-color); font-size: 16px; align-items: center; justify-content: center; }
+@media (min-width: 1221px) { .products-slider .swiper-btn { display: flex; } }
+
+/* Forms, buttons, panels: rounded like the reference */
+.form-control { border-radius: 10px; box-shadow: none; }
+.btn { border-radius: 9999px; }
+.btn-primary { background: var(--primary-color); border-color: var(--primary-color); }
+.btn-primary:hover, .btn-primary:focus { background: #333; border-color: #333; }
+.mo-search-input { border-radius: 10px; box-shadow: 0 7px 29px rgba(100, 100, 111, .2); border-color: transparent; }
+.panel, .acc-aside { border-radius: 16px; overflow: hidden; }
+.acc-aside .aside-head { border-radius: 16px 16px 0 0; }
+.main-img, .main-img .fancy-link, .thumbs-imgs img { border-radius: 16px; }
+
+/* Product card video (reference: video fills the image, small rounded thumbnail in the corner) */
+.product-img { position: relative; }
+.product-img:has(.product-video) { aspect-ratio: 1; }
+.product-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s; pointer-events: none; }
+.product-video.is-playing { opacity: 1; }
+.product-img:has(.product-video.is-playing) img {
+  position: absolute; z-index: 1; bottom: 10px; left: 10px;
+  width: 56px; height: 56px; object-fit: cover; transform: none;
+  border: 1px solid rgba(255,255,255,.55); border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.08);
+}
+
+/* Add Address: map picker */
+.map-picker { margin-bottom: 24px; }
+.map-picker__search { position: relative; margin-bottom: 12px; }
+.map-picker__search input { height: 46px; padding-inline-end: 48px; border-radius: 10px; }
+.map-picker__search-btn { position: absolute; top: 0; inset-inline-end: 0; width: 46px; height: 46px; border: 0; background: none; color: #555; }
+.map-picker__map { height: 380px; border-radius: 12px; border: 1px solid #e6e6e6; z-index: 0; }
+.map-picker__map.is-invalid { border-color: #d9534f; box-shadow: 0 0 0 3px rgba(217,83,79,.15); }
+.map-picker__locate { margin-top: 12px; padding: 10px 16px; border: 1px solid #000; border-radius: 10px; background: #fff; font-weight: 700; }
+.map-picker__locate:hover { background: #000; color: #fff; }
+.map-picker__hint { margin: 10px 0; color: #777; font-size: 13px; }
+.map-picker__picked { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; background: #f7f7f7; }
+.map-picker__picked .fa { font-size: 22px; color: #c0392b; }
+.map-picker__picked strong { display: block; margin-bottom: 2px; }
+@media (max-width: 767px) { .map-picker__map { height: 300px; } }
+
+/* Product page: pill add-to-cart and quantity (reference s-button / quantity input) */
+.add-to-cart { border-radius: 9999px; }
+.qty-div .qty { border-radius: 9999px; }
+
+/* Section heading row inside the container: title at start, "view all" at end (reference pd-showcase head) */
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.sec-head .sec-title { margin: 0; }
+.sec-viewall { font-size: 14px; color: var(--text-color); text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+.sec-viewall:hover { color: var(--secondery-color); }

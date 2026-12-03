@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head prefix="og:http://ogp.me/ns# fb:http://ogp.me/ns/fb# product:http://ogp.me/ns/product#">
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="google-site-verification" content="rOHtKPlprkwwiSWY6ISYjsxXOHbnwSBmH8uQZu04yFA" />
+        <meta name="facebook-domain-verification" content="t26cjab66gce95onxi5cnil3mwn5wi" />
+
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+		<title>إضافة عنوان</title>
+		
+				
+		<script src="catalog/view/theme/mk_theme/assets/js/jquery-2.2.1.min.js"></script>
+		<script src="static/static-shim.js"></script>
+		<script src="catalog/view/theme/mk_theme/assets/js/bootstrap.min.js"></script>
+		<script src="catalog/view/theme/mk_theme/assets/js/select2.min.js"></script>
+		<script src="catalog/view/theme/mk_theme/assets/js/swiper.min.js"></script>
+		<script src="catalog/view/theme/mk_theme/assets/js/jquery.fancybox.min.js"></script>
+		<script src="catalog/view/theme/mk_theme/lib/sweetalert2/sweetalert2.all.min.js"></script>
+		<script src="catalog/view/theme/mk_theme/assets/js/main.js"></script>
+
+					<link href="catalog/view/javascript/jquery/datetimepicker/bootstrap-datetimepicker.min.css" type="text/css" rel="stylesheet" media="screen"/>
+					<link href="catalog/view/javascript/intl-tel/intlTelInput.min.css" type="text/css" rel="stylesheet" media="screen"/>
+					<link href="catalog/view/javascript/intl-tel/custom.css" type="text/css" rel="stylesheet" media="screen"/>
+		
+					<script src="catalog/view/javascript/jquery/datetimepicker/moment/moment.min.js" type="text/javascript"></script>
+					<script src="catalog/view/javascript/jquery/datetimepicker/moment/moment-with-locales.min.js" type="text/javascript"></script>
+					<script src="catalog/view/javascript/jquery/datetimepicker/bootstrap-datetimepicker.min.js" type="text/javascript"></script>
+					<script src="catalog/view/javascript/intl-tel/intlTelInput.min.js" type="text/javascript"></script>
+					<script src="catalog/view/javascript/intl-tel/initialize.js" type="text/javascript"></script>
+		
+                    <!-- Google Tag Manager -->
+            
+            <!-- End Google Tag Manager -->
+        
+        <script>const OC_ENV = 'PROD';</script>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+		<script src="catalog/view/theme/mk_theme/lib/common.js" type="text/javascript"></script>
+		<link href="catalog/view/theme/mk_theme/dist/css/main.css" rel="stylesheet"/>
+		<link href="catalog/view/theme/mk_theme/dist/css/fullwidth.css" rel="stylesheet"/>
+
+        <meta name="robots" content="none"/>
+<link rel="alternate" href="https://alatarji.com/en/account/register" hreflang="en-gb"/>
+<link rel="alternate" href="https://alatarji.com/ar/account/register" hreflang="ar"/>
+
+      
+					<link href="https://alatarji.com/ar/account/register" rel="canonical"/>
+					<link href="image/catalog/atarjiicons/%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%B1%20800%20%D8%A8%D9%83%D8%B3%D9%84.webp" rel="icon"/>
+						<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+	<body>
+
+                    <!-- Google Tag Manager (noscript) -->
+            
+            <!-- End Google Tag Manager (noscript) -->
+            
+                        <script>
+                dataLayer.push({
+                    'user_email': 'guest@alatarji.com',
+                    'user_telephone': '0000000000',
+                })
+            </script>
+                            
+
+                <div class="header-message hidden">
+            توصيل مجاني فوق 299 ريال
+			<span class="lnr lnr-cross closeBtn"></span>
+		</div>
+        <script>
+            if (localStorage.getItem('header_comment') === null || localStorage.getItem('header_comment_exp') < Date.now()) {
+                $('.header-message').removeClass('hidden');
+            }
+        </script>
+        		<!-- Start Header -->
+		<div class="mo-overlay"></div>
+		<header>
+			<div class="top-bar">
+				<div class="container">
+					<div class="top-bar-flex">
+						<h6 class="welcome fixall">مرحبًا بكم في متجر العطرجي</h6>
+						<div class="top-settings">
+							<div class="top-setting acc">
+								<span class="setting-anchor">حسابي
+								</span>
+								<div class="top-dropDown">
+																			<a class="fixall drop-link" href="register.html">تسجيل جديد</a>
+										<a class="fixall drop-link" href="login.html">تسجيل الدخول</a>
+																	</div>
+							</div>
+							<form class="top-setting curr form-currency" action="https://alatarji.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data">
+                                    <span class="setting-anchor"><small>العملة:</small> الريال السعودي</span>
+                            <div class="top-dropDown">
+                <a role="button" name="AED" class="fixall drop-link currency-select">الدرهم الإماراتي</a>
+                <a role="button" name="BHD" class="fixall drop-link currency-select">الدينار البحريني</a>
+                <a role="button" name="KWD" class="fixall drop-link currency-select">الدينار الكويتي</a>
+                <a role="button" name="SAR" class="fixall drop-link currency-select">الريال السعودي</a>
+                <a role="button" name="OMR" class="fixall drop-link currency-select">الريال العماني</a>
+                <a role="button" name="QAR" class="fixall drop-link currency-select">الريال القطري</a>
+            </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="https://alatarji.com/ar/account/register" />
+</form>
+ 
+							<form class="top-setting lang form-language" action="https://alatarji.com/index.php?route=common/language/language" method="post" enctype="multipart/form-data">
+                    <span class="setting-anchor">اللغة: <small>عربي</small></span>
+            <div class="top-dropDown">
+                <a role="button" name="en-gb" class="fixall drop-link language-select">English</a>
+                <a role="button" name="ar" class="fixall drop-link language-select">عربي</a>
+            </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="account/register" />
+</form>
+
+
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="sec-header">
+				<div class="container">
+					<div class="header">
+						<div class="logo-cont">
+							<a role="button" class="menu-icon fixall">
+								<span class="lnr lnr-menu"></span>
+							</a>
+							<a href="index.html" class="logo fixall">
+								<img src="image/catalog/Logo/LOGO-3.webp" class="img-responsive">
+							</a>
+							<div class="cart dropdown mo-dropdown-cart">
+								<a role="button" class="cart-ico user-anchor mo-cart-icon fixall">
+									<span class="lnr lnr-cart"></span>
+									<span class="mo-count items-count ">0</span>
+								</a>
+															</div>
+						</div>
+
+
+						<div class="mo-search-form" id="search">
+	<input type="text" class="mo-search-input fixall" name="search" value="" placeholder="كلمة البحث">
+	<button class="mo-search-btn fixall">
+		<span class="lnr lnr-magnifier"></span>
+	</button>
+    <div class="search_suggests"></div>
+</div>
+<div class="search_overlay"></div>
+<script>
+    $('.mo-search-input').on('keyup', function(){
+        thisVal = $(this).val();
+
+        if (thisVal.length > 2) {
+            $url = 'index.php?route=common/search/autocomplete&keyword=' + thisVal;
+            $('#search .search_suggests').load( encodeURI($url) + ' ul', function(r,status){
+                if (status == 'success') {
+                    $('#search').addClass('open');
+                    $('.search_overlay').addClass('open');
+                }
+            });
+        } else {
+            setTimeout(function(){
+                $('#search .search_suggests').html('');
+                $('#search').removeClass('open');
+                $('.search_overlay').removeClass('open');
+            }, 200);
+        }
+
+    });
+
+    $('.searchInput').on('focus', function(){
+        $(this).trigger('keyup');
+    });
+
+    $('.search_overlay').on('click', function(){
+        $('#search .search_suggests').html('');
+        $('#search').removeClass('open');
+        $('.search_overlay').removeClass('open');
+    })
+</script>
+
+						<div class="contact-links">
+							<a href="tel:+966502775989" class="contact-link fixall">
+								<span class="lnr lnr-phone-handset"></span>
+								<span class="contact-text">+966502775989</span>
+							</a>
+							<a href="mailto:info@alatarji.com" class="contact-link fixall">
+								<span class="lnr lnr-envelope"></span>
+								<span class="contact-text">info@alatarji.com</span>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="navbar-cont">
+					<div class="container">
+						<div class="nav-flex">
+							<nav>
+                                <a href="index.html" class="nav-logo fixall">
+                                    <img src="image/catalog/Logo/LOGO-3.webp" class="img-responsive">
+                                </a>
+								<span class="lnr lnr-cross close-menu"></span>
+								<ul class="mo-navbar fixall list-unstyled">
+										<li class="cats-li drop-btn">
+		<h6 class="cats-a fixall active">
+			<span class="lnr lnr-menu"></span>
+			تسوق حسب الأقسام
+		</h6>
+		<ul class="sub-ul fixall list-unstyled">
+												<li class="sub-li">
+						<a href="category.html" class="sub-a fixall">
+							عروض الجمعة البيضاء
+						</a>
+					</li>
+																<li class="sub-li sub2-btn">
+						<a href="category.html" class="sub-a fixall">
+							العطور
+						</a>
+						<ul class="sub2-ul list-unstyled fixall">
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										العطور الرجالية
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										العطور النسائية
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										عطور للجنسين
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										العطور العربية
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										معطرات الجسم
+									</a>
+								</li>
+													</ul>
+					</li>
+																<li class="sub-li sub2-btn">
+						<a href="category.html" class="sub-a fixall">
+							البخور
+						</a>
+						<ul class="sub2-ul list-unstyled fixall">
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										عود البخور الطبيعي
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										المبثوث و المعمول
+									</a>
+								</li>
+													</ul>
+					</li>
+																<li class="sub-li sub2-btn">
+						<a href="category.html" class="sub-a fixall">
+							الدهون العطرية والمخلطات
+						</a>
+						<ul class="sub2-ul list-unstyled fixall">
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										نوادر دهن العود
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										مختارات دهن العود
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										العنبر
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										الورد الطبيعي
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										المسك
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										الخلطات العربية
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										العطور الزيتية
+									</a>
+								</li>
+													</ul>
+					</li>
+																<li class="sub-li">
+						<a href="category.html" class="sub-a fixall">
+							العينات التجريبية
+						</a>
+					</li>
+																<li class="sub-li sub2-btn">
+						<a href="category.html" class="sub-a fixall">
+							لوشن وكريمات الجسم
+						</a>
+						<ul class="sub2-ul list-unstyled fixall">
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										كريمات الجسم
+									</a>
+								</li>
+															<li class="sub-li">
+									<a href="category.html" class="sub-a fixall">
+										لوشن الجسم 
+									</a>
+								</li>
+													</ul>
+					</li>
+																<li class="sub-li">
+						<a href="category.html" class="sub-a fixall">
+							الشموع المعطرة
+						</a>
+					</li>
+																<li class="sub-li">
+						<a href="category.html" class="sub-a fixall">
+							عطور منزلية
+						</a>
+					</li>
+																<li class="sub-li">
+						<a href="category.html" class="sub-a fixall">
+							المجموعات المميزة
+						</a>
+					</li>
+									</ul>
+	</li>
+
+									<li class="nav-li home-li separator-li">
+										<a href="index.html" class="nav-a fixall">الرئيسية</a>
+									</li>
+									<li class="nav-li separator-li">
+										<a href="special.html" class="nav-a fixall">
+											العروض المميزة
+										</a>
+									</li>
+									<li class="nav-li">
+										<a href="latest.html" class="nav-a fixall">
+											وصل حديثاً
+										</a>
+									</li>
+									<li class="nav-li hidden-xs">
+										<a href="about.html" class="nav-a fixall">
+											من نحن
+										</a>
+									</li>
+									<li class="nav-li hidden-xs">
+										<a href="contact.html" class="nav-a fixall">
+											اتصل بنا
+										</a>
+									</li>
+									<li class="nav-li xs-li drop-btn">
+										<form class="top-setting lang form-language" action="https://alatarji.com/index.php?route=common/language/language" method="post" enctype="multipart/form-data">
+                    <span class="setting-anchor">اللغة: <small>عربي</small></span>
+            <div class="top-dropDown">
+                <a role="button" name="en-gb" class="fixall drop-link language-select">English</a>
+                <a role="button" name="ar" class="fixall drop-link language-select">عربي</a>
+            </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="account/register" />
+</form>
+
+
+									</li>
+									<li class="nav-li xs-li drop-btn">
+										<form class="top-setting curr form-currency" action="https://alatarji.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data">
+                                    <span class="setting-anchor"><small>العملة:</small> الريال السعودي</span>
+                            <div class="top-dropDown">
+                <a role="button" name="AED" class="fixall drop-link currency-select">الدرهم الإماراتي</a>
+                <a role="button" name="BHD" class="fixall drop-link currency-select">الدينار البحريني</a>
+                <a role="button" name="KWD" class="fixall drop-link currency-select">الدينار الكويتي</a>
+                <a role="button" name="SAR" class="fixall drop-link currency-select">الريال السعودي</a>
+                <a role="button" name="OMR" class="fixall drop-link currency-select">الريال العماني</a>
+                <a role="button" name="QAR" class="fixall drop-link currency-select">الريال القطري</a>
+            </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="https://alatarji.com/ar/account/register" />
+</form>
+ 
+									</li>
+									<li class="nav-li xs-li drop-btn separator-li">
+										<a role="button" class="nav-a fixall">حسابي</a>
+										<ul class="sub-ul fixall list-unstyled">
+																							<li class="sub-li">
+													<a href="register.html" class="sub-a fixall">
+														تسجيل جديد
+													</a>
+												</li>
+												<li class="sub-li">
+													<a href="login.html" class="sub-a fixall">
+														تسجيل الدخول
+													</a>
+												</li>
+																					</ul>
+									</li>
+									<li class="nav-li">
+										<a href="track-order.html" class="nav-a fixall" style="color:#d02020">
+											تتبع الطلب
+										</a>
+									</li>
+								</ul>
+							</nav>
+							<div class="cart dropdown mo-dropdown-cart">
+								<a role="button" class="user-anchor mo-cart-icon cart-ico fixall">
+									<span class="lnr lnr-cart"></span>
+									<span class="mo-text">العربة</span>
+									<span class="mo-count items-count ">0</span>
+								</a>
+								<ul class="dropdown-menu cartMenu">
+	<li class="sideCartHeader">
+		<h1>
+			سلة التسوق
+		</h1>
+		<span class="lnr lnr-cross sideCartClose"></span>
+	</li>
+			<li class="sideCartEmpty">
+			<p class="sideCartEmpty">
+				<span class="lnr lnr-cart"></span>
+				سلة الشراء فارغة !
+			</p>
+		</li>
+	</ul>
+<div class="sideCartOverlay"></div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+	
+
+ <!-- Start breadcrumb -->
+    <section class="page-breadcrumb">
+        <div class="container">
+            <ul class="mo-breadcrumb list-unstyled fixall">
+                				<li class="mo-breadcrumb-li">
+				<a href="index.html" class="mo-breadcrumb-a fixall home">
+				<i class="fa fa-home"></i>
+				</a>
+			</li>
+					<li class="mo-breadcrumb-li">
+				<a href="#" class="mo-breadcrumb-a fixall home">
+				الحساب
+				</a>
+			</li>
+					<li class="mo-breadcrumb-li">
+				<a href="address.html" class="mo-breadcrumb-a fixall home">
+				إضافة عنوان
+				</a>
+			</li>
+		            </ul>
+        </div>
+    </section>
+    <!-- End breadcrumb -->
+<div id="account-address" class="container">
+    <div class="row"><div id="column-left" class="col-sm-3">
+    <aside class="acc-aside">
+	<h3 class="aside-head fixall">
+		الحساب
+	</h3>
+	<ul class="acc-list list-unstyled fixall">
+					<li class="acc-li">
+				<a href="login.html" class="acc-a fixall">
+					دخول
+				</a>
+			</li>
+			<li class="acc-li">
+				<a href="register.html" class="acc-a fixall">
+					تسجيل
+				</a>
+			</li>
+			<li class="acc-li">
+				<a href="#" class="acc-a fixall">
+					نسيت كلمة المرور
+				</a>
+			</li>
+				<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				حسابي
+			</a>
+		</li>
+				<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				دفتر العناويين
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				قائمة رغباتي
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				طلباتي
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				ملفات التنزيل الرقمية
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				المدفوعات المتكررة
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				نقاط المكافآت
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				المنتجات المرتجعة
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				رصيدي
+			</a>
+		</li>
+		<li class="acc-li">
+			<a href="#" class="acc-a fixall">
+				القائمة البريدية
+			</a>
+		</li>
+			</ul>
+</aside>
+
+  </div>
+
+                <div id="content" class="col-sm-9">
+      <h1>إضافة عنوان</h1>
+      <form class="form-horizontal address-form" action="#" method="post">
+        <fieldset>
+          <legend>حدد موقعك على الخريطة</legend>
+          <div class="map-picker" data-address="[name=address_1]" data-district="[name=district]" data-city="[name=city]" data-postcode="[name=postcode]">
+            <div class="map-picker__search">
+              <input type="search" class="form-control" placeholder="ابحث عن حي أو شارع" aria-label="ابحث عن حي أو شارع" />
+              <button type="button" class="map-picker__search-btn" aria-label="ابحث عن حي أو شارع"><i class="fa fa-search"></i></button>
+            </div>
+            <div class="map-picker__map"></div>
+            <button type="button" class="map-picker__locate"><i class="fa fa-crosshairs"></i> استخدم موقعي الحالي</button>
+            <p class="map-picker__hint">اسحب الدبوس أو اضغط على الخريطة لتحديد موقع التوصيل بدقة</p>
+            <div class="map-picker__picked">
+              <i class="fa fa-map-marker"></i>
+              <div><strong>الموقع المحدد</strong><span data-picked>لم يتم تحديد موقع بعد</span></div>
+            </div>
+            <input type="hidden" name="latitude" data-lat />
+            <input type="hidden" name="longitude" data-lng />
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>تفاصيل العنوان</legend>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-firstname">الاسم الأول</label>
+            <div class="col-sm-9"><input type="text" name="firstname" id="input-firstname" placeholder="الاسم الأول" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-lastname">اسم العائلة</label>
+            <div class="col-sm-9"><input type="text" name="lastname" id="input-lastname" placeholder="اسم العائلة" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-telephone">رقم الجوال</label>
+            <div class="col-sm-9"><input type="tel" name="telephone" id="input-telephone" placeholder="رقم الجوال" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-address_1">العنوان (الشارع ورقم المبنى)</label>
+            <div class="col-sm-9"><input type="text" name="address_1" id="input-address_1" placeholder="العنوان (الشارع ورقم المبنى)" class="form-control" /></div>
+          </div>
+          <div class="form-group">
+            <label class="col-sm-3 control-label" for="input-address_2">تفاصيل إضافية (شقة، علامة مميزة)</label>
+            <div class="col-sm-9"><input type="text" name="address_2" id="input-address_2" placeholder="تفاصيل إضافية (شقة، علامة مميزة)" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-district">الحي</label>
+            <div class="col-sm-9"><input type="text" name="district" id="input-district" placeholder="الحي" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-city">المدينة</label>
+            <div class="col-sm-9"><input type="text" name="city" id="input-city" placeholder="المدينة" class="form-control" /></div>
+          </div>
+          <div class="form-group">
+            <label class="col-sm-3 control-label" for="input-postcode">الرمز البريدي</label>
+            <div class="col-sm-9"><input type="text" name="postcode" id="input-postcode" placeholder="الرمز البريدي" class="form-control" /></div>
+          </div>
+          <div class="form-group required">
+            <label class="col-sm-3 control-label" for="input-country">الدولة</label>
+            <div class="col-sm-9"><select name="country_id" id="input-country" class="form-control"><option value="184" selected>المملكة العربية السعودية</option></select></div>
+          </div>
+          <div class="form-group">
+            <label class="col-sm-3 control-label">تعيين كعنوان افتراضي</label>
+            <div class="col-sm-9">
+              <label class="radio-inline"><input type="radio" name="default" value="1" /> نعم</label>
+              <label class="radio-inline"><input type="radio" name="default" value="0" checked="checked" /> لا</label>
+            </div>
+          </div>
+        </fieldset>
+        <div class="buttons clearfix">
+          <a href="index.html" class="btn btn-default">رجوع</a>
+          <input type="submit" value="حفظ العنوان" class="btn btn-primary" />
+        </div>
+      </form>
+    </div>
+    </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="catalog/view/theme/mk_theme/dist/js/map-picker.js"></script>
+<!-- Start Footer -->
+<footer>
+	<div class="container">
+		<div class="footer">
+			<div class="row">
+				<div class="col-md-4">
+					<div class="footer-about">
+                        						<div class="footer-logo">
+							<img src="image/catalog/Logo/LOGO-3.webp" class="img-responsive">
+						</div>
+                        
+						                            <p class="footer-text fixall">مصنع مشعل مظفر عطرجي اسم جمع بين الخبرة العريقة والتقنية الحديثة في تصنيع العود والعطورات الشرقية بانتقاء أفضل الروائح و مزجها باتقان لينتج من أجلكم أصالة الماضي في تصاميم تناسب أذواقكم وتطلعاتكم.</p>
+                                                
+                        <div class="business-verification" style="margin-top: 15px">
+                            <img src="image/payment/mc.png" alt="Ministry of Commerce">
+                            <div>
+                                <h5 style="">السجل التجاري</h5>
+                                <p>7011989667</p>
+                            </div>
+                        </div>
+
+                        <a class="business-verification" href="https://drive.google.com/file/d/1Wa9WgdDwby_Y_VmGjrVsegbVB8A538KD/view?usp=sharing" target="_blank">
+                            <img src="image/payment/vat.webp" alt="Ministry of Commerce">
+                            <div>
+                                <h5 style="">الرقم الضريبي</h5>
+                                <p>300251362700003</p>
+                            </div>
+                        </a>
+
+                        <div class="payment-methods-grid">
+                            <div class="payment-method-item">
+                                <img src="image/payment/madeinksa.svg" alt="Made in KSA">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/mada.png" alt="Mada">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/cards.png" alt="Credit cards">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/madfu.webp" alt="Madfu">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/applepay.webp" alt="Applepay">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/tabby.png" alt="Tabby">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/tamara.png" alt="Tamara">
+                            </div>
+                            <div class="payment-method-item">
+                                <img src="image/payment/cod.png" alt="Cash on delivery">
+                            </div>
+                            <a class="payment-method-item" href="https://drive.google.com/file/d/1rJ1M-5wIpGNNcDuKkK7R8MKJEb23Xm3N/view?usp=sharing" target="_blank">
+                                <img src="image/payment/sbc.webp" alt="SBC">
+                            </a>
+                        </div>
+
+                        
+					</div>
+				</div>
+				<div class="col-md-2 col-sm-3">
+					<div class="nav-foot-cont">
+						<h4 class="foot-head fixall nav-foot-head">
+							معلومات
+						</h4>
+						<ul class="foot-nav fiall list-unstyled">
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">الخصوصية</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">الرؤية و الرسالة</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">الشحن والتوصيل</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">تاريخنا</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">حساباتنا البنكية</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">سياسة الاسترجاع والاستبدال</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">شروط الاستخدام</a>
+								</li>
+															<li class="foot-li">
+									<a href="about.html" class="foot-a fixall">من نحن</a>
+								</li>
+															<li class="foot-li">
+									<a href="#" class="foot-a fixall">المصنع</a>
+								</li>
+													</ul>
+					</div>
+				</div>
+				<div class="col-md-2 col-sm-3">
+					<div class="nav-foot-cont">
+						<h4 class="foot-head fixall nav-foot-head">
+							خدمات العملاء
+						</h4>
+						<ul class="foot-nav fiall list-unstyled">
+							<li class="foot-li">
+								<a href="contact.html" class="foot-a fixall">اتصل بنا</a>
+							</li>
+							<li class="foot-li">
+								<a href="#" class="foot-a fixall">إرجاع الطلب</a>
+							</li>
+							<li class="foot-li">
+								<a href="#" class="foot-a fixall">خريطة الموقع</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6">
+					<div class="newsletter-cont">
+	<h4 class="foot-head fixall nav-foot-head">
+		النشرة البريدية
+	</h4>
+	<div class="foot-nav">
+		<h6 class="news-subhead fixall">
+			ليصلك جديد المنتجات وأفضل العروض
+		</h6>
+		<div class="news-form">
+			<div class="news-input-cont">
+				<input type="email" class="news-input fixall" placeholder="ادخل بريدك الإلكتروني">
+				<span class="mail-ico lnr lnr-envelope"></span>
+			</div>
+			<button class="news-btn subs-btn fixall">اشتراك</button>
+		</div>
+	</div>
+</div>
+
+<script>
+    $('.subs-btn').on('click', function() {
+        var emailpattern = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+        const emailInput = $(this).parent().find('input[type="email"]');
+        var email = emailInput.val();
+        console.log(email);
+        if(email != "") {
+            if(!emailpattern.test(email)) {
+                if (document.dir == "rtl"){
+                    var btnOk = "موافق";
+                    var content = "البريد الالكتروني غير صحيح";
+                    var title = "عفواً"
+                } else {
+                    var btnOk = "OK";
+                    var content = "The E-mail address is not correct";
+                    var title = "Sorry"
+                }
+                Swal.fire({
+                    title: title,
+                    html: content,
+                    icon: "error",
+                    showCancelButton: false,
+                    confirmButtonClass: 'btn-danger',
+                    confirmButtonText: btnOk
+                });
+
+                return false;
+            } else {
+                $.ajax({
+                    url: 'index.php?route=extension/module/newsletters/newSubscribe',
+                    type: 'POST',
+                    data: {email: emailInput.val()},
+                    dataType: 'json',
+
+
+                    success: function(data) {
+
+                        if (document.dir == "rtl"){
+                            var btnOk = "موافق";
+                        } else {
+                            var btnOk = "OK";
+                        }
+
+                        Swal.fire({
+                            title: " ",
+                            html: data.message,
+                            icon: data.type,
+                            showCancelButton: false,
+                            confirmButtonClass: 'btn-success',
+                            confirmButtonText: btnOk
+                        });
+
+                        if (data.type == 'success') {
+                            emailInput.val('');
+                        }
+                    }
+
+                });
+
+                return false;
+            }
+
+        } else {
+
+            if (document.dir == "rtl"){
+                var btnOk = "موافق",
+                    text  = "البريد الالكترونى مطلوب",
+                    title = "عفواً";
+            } else {
+                var btnOk = "OK",
+                    text  = "Email is required",
+                    title ="Please";
+            }
+
+            Swal.fire({
+                title: title,
+                html: text,
+                icon: "error",
+                showCancelButton: false,
+                confirmButtonClass: 'btn-danger',
+                confirmButtonText: btnOk
+            });
+
+            $(email).focus();
+            return false;
+        }
+    })
+</script>
+											<div class="social-cont">
+							<h4 class="foot-head fixall social-head">
+								تابعنا على
+							</h4>
+							<div class="socials">
+								                                    									<a href="https://www.facebook.com/m.alatarji" class="social fixall" target="_blank">
+										<i class="social_channel fab fa-facebook"></i>
+									</a>
+                                    								                                    									<a href="https://www.snapchat.com/add/alatarji" class="social fixall" target="_blank">
+										<i class="social_channel fab fa-snapchat"></i>
+									</a>
+                                    								                                    									<a href="https://www.instagram.com/alatarji/" class="social fixall" target="_blank">
+										<i class="social_channel fab fa-instagram"></i>
+									</a>
+                                    								                                    									<a href="https://x.com/MISHAL_ALATARJI" class="social fixall" target="_blank">
+										<i class="social_channel fab fa-twitter"></i>
+									</a>
+                                    								                                    								                                    									<a href="https://www.tiktok.com/@mishal.muzafar.atarji" class="social fixall" target="_blank">
+										<i class="social_channel fab fa-tiktok"></i>
+									</a>
+                                    															</div>
+						</div>
+						<style>
+							.social_channel.fa-facebook:before {
+								content: "\f39e";
+							}
+							.social_channel.fa-twitter:before {
+								content: "\e61b";
+							}
+							.social_channel.fa-snapchat:before {
+								content: '\f2ac';
+							}
+						</style>
+					
+                                        <a href="https://wa.me/966507772122" target="_blank" class="whats fixall" style="margin-inline: auto;">
+                        <i class="fab fa-whatsapp"></i>
+
+                        تحدث إلينا عبر Whatsapp
+                    </a>
+                    				</div>
+			</div>
+		</div>
+	</div>
+    
+        
+    
+	<div class="last-footer">
+		<div class="container">
+			<div class="last-footer-flex" style="justify-content:center">
+				<div class="copyright">
+					©
+					متجر عطور مشعل مظفر العطرجي
+					2026
+				</div>
+							</div>
+		</div>
+	</div>
+</footer>
+
+                <style>
+                    .currency_icon{
+                      fill: currentColor; 
+                      vertical-align: middle; 
+                    }
+                </style>
+            
+<!-- End Footer -->
+
+<style>
+    .cert_auth {
+        text-align: center;
+        padding-top: 10px;
+    }
+    .cert_auth span {
+        display: block;
+    }
+    .cert_auth:hover,
+    .cert_auth:focus {
+        color: #fff;
+    }
+
+    .payment-methods-grid {
+        display: grid;
+        gap: 5px;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 260px;
+        align-self: start;
+    }
+    .payment-method-item {
+        height: 50px;
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+    .payment-method-item img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .business-verification {
+        display: flex;
+        margin-bottom: 15px;
+        color: #fff;
+        gap: 10px;
+        align-self: start;
+    }
+    .business-verification:hover, .business-verification:focus {
+        color: #fff;
+    }
+    .business-verification img {
+        width: 50px;
+        height: 60px;
+    }
+    .business-verification h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+</style>
+
+</body>
+</html>
+ 
