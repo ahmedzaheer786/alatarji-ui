@@ -176,32 +176,44 @@ footer .last-footer { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.
 .pagination > li > a:hover, .pagination > li > a:focus { border-color: var(--primary-color); background: #fff; color: var(--primary-color); }
 .pagination > .active > span, .pagination > .active > span:hover { border-color: var(--primary-color); background: var(--primary-color); color: #fff; }
 
-/* Category filters (reference: plain sidebar, no boxes or black bars; bold group titles with a -/+ toggle,
-   rounded square checkboxes). Product grid stays 4 columns: listing images are 232px. Desktop/tablet only: on phones the theme's
-   slide-in filter panel stays as it is. */
+/* Category filters (reference: plain list, bold group titles with a -/+ toggle, rounded checkboxes).
+   Product grid stays 4 columns: listing images are 232px. */
+#column-left .tf-filter-group { padding: 0 0 24px; margin-bottom: 24px; border: 0; border-bottom: 1px solid #ececec; }
+#column-left .tf-filter-group-header { padding: 0; margin-bottom: 12px; font-size: 16px; }
+#column-left .tf-filter-group-title { font-size: 16px; font-weight: 700; color: var(--text-color); }
+#column-left .tf-filter-group-header .toggle-icon { position: relative; width: 12px; height: 12px; font-size: 0; transform: none !important; }
+#column-left .tf-filter-group-header .toggle-icon::before,
+#column-left .tf-filter-group-header .toggle-icon::after { content: ''; position: absolute; left: 0; top: 5px; width: 12px; height: 2px; border-radius: 2px; background: var(--text-color); transition: transform .2s; }
+#column-left .tf-filter-group-header .toggle-icon::after { transform: rotate(90deg) scaleX(0); }
+#column-left .tf-filter-group-header.collapsed .toggle-icon::after { transform: rotate(90deg); }
+#column-left .tf-filter-group-content { padding: 0; }
+#column-left .tf-filter .form-control { height: 40px; border-radius: 6px; border-color: #d1d5db; }
+#column-left .brands-grid .form-check-label { border-radius: 8px; overflow: hidden; }
+#column-left .cats-aside { clear: both; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+#column-left .cats-aside .aside-head { margin: 0 0 12px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--text-color); font-size: 16px; font-weight: 700; }
+#column-left .cats-aside .aside-head::before, #column-left .cats-aside .aside-head::after { display: none; }
+#column-left .cats-aside .acc-list { display: block !important; padding: 0; border: 0; } /* theme folds it into an accordion below 992px; shown open like the reference */
+#column-left .cats-aside .acc-li { border: 0; padding: 0; margin: 0; background: none; }
+#column-left .cats-aside .acc-a { display: block; padding: 6px 0; border: 0; background: none; color: #4b5563; font-size: 14px; font-weight: 500; text-transform: none; }
+#column-left .cats-aside .acc-a:hover, #column-left .cats-aside .acc-li.active > .acc-a { color: var(--text-color); font-weight: 700; }
+#column-left .cats-aside .sub-acc-list { padding-inline-start: 14px; margin: 2px 0 6px; border-inline-start: 1px solid #ececec; }
+#column-left .cats-aside .sub-acc-list .acc-a { padding: 5px 0; font-size: 13px; font-weight: 500; }
+/* desktop/tablet: plain sidebar, no box or black bar */
 @media (min-width: 768px) {
   #column-left .tf-filter { margin-top: 0 !important; background: none; box-shadow: none; border: 0; border-radius: 0; overflow: visible; }
   #column-left .tf-filter > .panel-heading { display: none; } /* black "Search Filter" bar; each group keeps its own clear button */
-  #column-left .tf-filter-group { padding: 0 0 24px; margin-bottom: 24px; border: 0; border-bottom: 1px solid #ececec; }
-  #column-left .tf-filter-group-header { padding: 0; margin-bottom: 12px; font-size: 16px; }
-  #column-left .tf-filter-group-title { font-size: 16px; font-weight: 700; color: var(--text-color); }
-  #column-left .tf-filter-group-header .toggle-icon { position: relative; width: 12px; height: 12px; font-size: 0; transform: none !important; }
-  #column-left .tf-filter-group-header .toggle-icon::before,
-  #column-left .tf-filter-group-header .toggle-icon::after { content: ''; position: absolute; left: 0; top: 5px; width: 12px; height: 2px; border-radius: 2px; background: var(--text-color); transition: transform .2s; }
-  #column-left .tf-filter-group-header .toggle-icon::after { transform: rotate(90deg) scaleX(0); }
-  #column-left .tf-filter-group-header.collapsed .toggle-icon::after { transform: rotate(90deg); }
-  #column-left .tf-filter-group-content { padding: 0; }
-  #column-left .tf-filter .form-control { height: 40px; border-radius: 6px; border-color: #d1d5db; }
-  #column-left .brands-grid .form-check-label { border-radius: 8px; overflow: hidden; }
   #column-left .tf-filter-apply { margin-top: 0; }
-
-  #column-left .cats-aside { margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
-  #column-left .cats-aside .aside-head { margin: 0 0 12px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--text-color); font-size: 16px; font-weight: 700; }
-  #column-left .cats-aside .aside-head::before, #column-left .cats-aside .aside-head::after { display: none; }
-  #column-left .cats-aside .acc-list { padding: 0; border: 0; }
-  #column-left .cats-aside .acc-li { border: 0; padding: 0; margin: 0; background: none; }
-  #column-left .cats-aside .acc-a { display: block; padding: 6px 0; border: 0; background: none; color: #4b5563; font-size: 14px; font-weight: 500; text-transform: none; }
-  #column-left .cats-aside .acc-a:hover, #column-left .cats-aside .acc-li.active > .acc-a { color: var(--text-color); font-weight: 700; }
-  #column-left .cats-aside .sub-acc-list { padding-inline-start: 14px; margin: 2px 0 6px; border-inline-start: 1px solid #ececec; }
-  #column-left .cats-aside .sub-acc-list .acc-a { padding: 5px 0; font-size: 13px; font-weight: 500; }
+}
+/* phone: the theme's slide-in panel, made complete like the reference drawer: categories inside
+   (moved there by sticky-aside.js), scrolls when long, brand-black header, Apply button pinned at the bottom */
+@media (max-width: 767px) {
+  #column-left .tf-filter.panel { overflow-y: auto; display: flex; flex-direction: column; }
+  #column-left .tf-filter.panel .tf-filter-head { position: sticky; top: 0; z-index: 2; padding: 14px 20px; background: var(--primary-color); }
+  #column-left .tf-filter.panel .tf-filter-head h4 { margin: 0; font-size: 16px; font-weight: 700; }
+  #column-left .tf-filter.panel .tf-filter-head .tf-filter-close { color: #fff; font-size: 18px; }
+  #column-left .tf-filter .tf-list-filter-group { margin: 0; padding: 20px 20px 0; flex: 1 0 auto; display: flex; flex-direction: column; }
+  #column-left .tf-filter .tf-list-filter-group > [class*="col-"] { padding-left: 0; padding-right: 0; float: none; width: auto; }
+  #column-left .tf-filter .cats-aside { display: block !important; margin: 0 0 24px; }
+  #column-left .tf-filter .tf-list-filter-group > [class*="col-"]:last-child { position: sticky; bottom: 0; margin-top: auto; padding: 12px 0 16px; background: #fff; }
+  #column-left .tf-filter .tf-filter-apply { display: block; height: 44px; margin: 0; font-size: 15px; font-weight: 700; }
 }
