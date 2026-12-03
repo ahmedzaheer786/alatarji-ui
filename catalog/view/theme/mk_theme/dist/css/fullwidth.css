@@ -163,7 +163,15 @@ footer .last-footer { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.
 }
 
 /* Category/listing sidebar (filters): stays in view while the products scroll, released at the end of the
-   row so it never runs into the footer. 64px = fixed navbar on scroll (48px) + gap. */
+   row so it never runs into the footer. */
 @media (min-width: 768px) {
-  #column-left { position: sticky; top: 64px; max-height: calc(100vh - 80px); overflow-y: auto; scrollbar-width: thin; }
+  #column-left { position: sticky; top: 24px; } /* exact offset set by sticky-aside.js */
 }
+
+/* Pagination (listing pages): round buttons like the slider arrows */
+.pagination { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+#content > .row:has(> .col-sm-6 > .pagination) { margin-top: 32px; }
+@media (min-width: 768px) { #content > .row:has(> .col-sm-6 > .pagination) { display: flex; align-items: center; } #content > .row:has(> .col-sm-6 > .pagination)::before { display: none; } }
+.pagination > li > a, .pagination > li > span { float: none; margin: 0; min-width: 40px; height: 40px; padding: 0 12px; display: flex; align-items: center; justify-content: center; border: 1px solid #e6e6e6; border-radius: 9999px !important; color: var(--text-color); background: #fff; line-height: 1; }
+.pagination > li > a:hover, .pagination > li > a:focus { border-color: var(--primary-color); background: #fff; color: var(--primary-color); }
+.pagination > .active > span, .pagination > .active > span:hover { border-color: var(--primary-color); background: var(--primary-color); color: #fff; }
