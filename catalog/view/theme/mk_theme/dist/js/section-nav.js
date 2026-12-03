@@ -6,8 +6,10 @@ document.querySelectorAll('.products-slider-sec').forEach(function (sec) {
   if (!head || !slider) return;
   var nav = document.createElement('div');
   nav.className = 'sec-nav';
-  [].slice.call(slider.children).forEach(function (el) {
-    if (el.classList.contains('swiper-btn')) nav.appendChild(el);
+  // previous first, then next: reads "< >" in English and "→ ←" in Arabic (flex follows the page direction)
+  ['.swiper-button-prev', '.swiper-button-next'].forEach(function (sel) {
+    var el = slider.querySelector(':scope > ' + sel);
+    if (el) nav.appendChild(el);
   });
   if (nav.children.length) head.querySelector('.sec-title').after(nav);
 });
