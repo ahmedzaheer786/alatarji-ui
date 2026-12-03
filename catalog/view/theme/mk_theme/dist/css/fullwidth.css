@@ -1,0 +1,25 @@
+/* Full-width layout, client request (reference: almajed4oud.com).
+   Loaded after main.css. Homepage only for now; link it on every page when inner pages are done. */
+
+/* Wider content area: less empty space at the sides */
+@media (min-width: 1200px) {
+  .container { width: 100%; max-width: 1600px; padding: 0 40px; }
+}
+
+/* Hero slider and banners: edge to edge */
+.main-slider-sec > .container,
+.banners-sec > .container { width: 100%; max-width: none; padding: 0; }
+.main-slider { margin-top: 0; }
+.main-slider .slider-img img { width: 100%; height: auto; display: block; }
+
+.banners-sec .row { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.banners-sec .row::before,
+.banners-sec .row::after { display: none; }
+.banners-sec .row > [class*="col-"] { width: auto; float: none; padding: 0; }
+.banners-sec .banner { margin: 0; }
+.banners-sec .banner img { display: block; }
+.banners-sec { margin-top: 6px; }
+
+@media (max-width: 767px) {
+  .banners-sec .row { grid-template-columns: 1fr; }
+}
