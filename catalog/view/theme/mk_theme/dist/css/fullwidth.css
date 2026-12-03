@@ -154,3 +154,10 @@ footer .last-footer { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.
   footer .payment-methods-grid { grid-column: 1 / -1; grid-row: auto; justify-content: flex-start; }
   footer .row > .col-md-4.col-sm-6 { grid-column: 1 / -1; }
 }
+
+/* Free-delivery message: sits over the top bar instead of pushing the page down. Semi-transparent so the
+   top-bar options (language, account, currency) show through, and clicks pass through to them. */
+@media (min-width: 768px) {
+  .header-message { position: absolute; top: 0; left: 0; right: 0; z-index: 20; height: 38px; padding: 0 8px; background: rgba(0, 0, 0, .4); pointer-events: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+  .header-message .closeBtn { pointer-events: auto; color: #ddd; }
+}
