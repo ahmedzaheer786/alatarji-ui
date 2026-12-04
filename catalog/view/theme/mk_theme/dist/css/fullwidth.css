@@ -1,3 +1,13 @@
+/* Tajawal again, with balanced vertical metrics: the files put the letters ~0.17em above the middle of their box
+   (and Windows uses taller 'win' metrics), so text sat high in every button/pill. Same files, same 1.2 line height. */
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-ExtraLight.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-ExtraLight.woff') format('woff'); font-weight: 200; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-Light.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-Light.woff') format('woff'); font-weight: 300; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-Regular.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-Regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-Medium.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-Medium.woff') format('woff'); font-weight: 500; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-Bold.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-Bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-ExtraBold.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-ExtraBold.woff') format('woff'); font-weight: 800; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+@font-face { font-family: tajawal; src: url('../fonts/TAJAWAL/Tajawal-Black.woff2') format('woff2'), url('../fonts/TAJAWAL/Tajawal-Black.woff') format('woff'); font-weight: 900; font-style: normal; font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 20%; }
+
 /* Layout and look copied from the reference (almajed4oud.com); client branding (logo, colors, font) unchanged.
    Loaded after main.css on every page. */
 
@@ -118,10 +128,10 @@ html[dir=ltr] .product .pro-label:first-child { border-radius: 16px 0 8px 0; }
 /* Header: icons vertically centred with their text (Tajawal sits high in its line box) */
 .contact-link, .mo-cart-icon { align-items: center; gap: 6px; }
 .contact-link .lnr, .mo-cart-icon .lnr { display: block; line-height: 1; }
-.contact-link .contact-text, .mo-cart-icon .mo-text { line-height: 1; padding-top: 3px; }
+.contact-link .contact-text, .mo-cart-icon .mo-text { line-height: 1; }
 .feat-icon { line-height: 1; }
-.feat-text { line-height: 1.2; padding-top: 3px; }
-.mo-cart-icon .mo-count { display: flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 2px 5px 0; line-height: 1; border-radius: 9999px; }
+.feat-text { line-height: 1.2; }
+.mo-cart-icon .mo-count { display: flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; line-height: 1; border-radius: 9999px; }
 
 /* Footer: compact rows inside the container (reference store-footer): about + 3 columns, then a strip with
    commercial register / VAT and all payment icons in one row. Client's black and white kept. */
@@ -262,9 +272,9 @@ footer .last-footer { background-color: transparent; border-top-color: rgba(255,
 footer .business-verification, footer .payment-methods-grid { border-top-color: rgba(255, 255, 255, .25); }
 
 /* Footer newsletter: outlined pill field with the mail icon inside (theme draws only a bottom line) */
-footer .news-form .news-input { box-sizing: border-box; height: 48px; padding: 4px 20px 0; padding-inline-start: 48px; line-height: 44px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 9999px; background: rgba(255, 255, 255, .12); color: #fff; }
+footer .news-form .news-input { box-sizing: border-box; height: 48px; padding: 0 20px; padding-inline-start: 48px; line-height: 46px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 9999px; background: rgba(255, 255, 255, .12); color: #fff; }
 footer .news-form .news-input:focus { border-color: #fff; background: rgba(255, 255, 255, .18); }
-footer .news-form .mail-ico { font-size: 18px; line-height: 1; transform: translateY(calc(-50% - 2px)); }
+footer .news-form .mail-ico { font-size: 18px; line-height: 1; transform: translateY(calc(-50% - 1px)); }
 html[dir=ltr] footer .news-form .mail-ico { left: 18px; }
 html[dir=rtl] footer .news-form .mail-ico { right: 18px; }
 footer .news-form .news-btn { height: 48px; font-size: 16px; font-weight: 700; }
@@ -420,3 +430,5 @@ section:is(.banners-sec, .products-slider-sec):nth-of-type(3n)::before { left: a
 .info-gallery > a, .info-collage > a { background: #fff; } /* OpenCart pads cached photos with white */
 @media (max-width: 991px) { #information-contact #content > .row > [class*=col-] { width: 100%; } }
 @media (max-width: 600px) { #information-contact #contact-form { padding: 20px 16px; } }
+.add_to_cart .lnr, .add-to-cart .lnr { transform: translateY(-2px); }
+.add_to_cart .lnr { font-size: 15px; } /* cart wheels make the glyph read low */
