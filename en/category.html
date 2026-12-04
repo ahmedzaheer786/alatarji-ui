@@ -45,7 +45,7 @@
 		<script src="../catalog/view/theme/mk_theme/lib/common.js" type="text/javascript"></script>
 		<link href="../catalog/view/theme/mk_theme/dist/css/main.css" rel="stylesheet"/>
 		<link href="../catalog/view/theme/mk_theme/dist/css/fullwidth.css?v=16" rel="stylesheet"/>
-		<link href="../catalog/view/theme/mk_theme/dist/css/redesign.css?v=1" rel="stylesheet"/>
+		<link href="../catalog/view/theme/mk_theme/dist/css/redesign.css?v=3" rel="stylesheet"/>
 
         <!-- Microdata -->
 <script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/alatarji.com\/en","name":"\u0645\u0635\u0646\u0639 \u0645\u0634\u0639\u0644 \u0645\u0638\u0641\u0631 \u0639\u0637\u0631\u062c\u064a"}}]}</script>
@@ -90,22 +90,21 @@
         </script>
         		<!-- Start Header -->
 		<div class="mo-overlay"></div>
-		<header>
-			<div class="top-bar">
-				<div class="container">
-					<div class="top-bar-flex">
-						<h6 class="welcome fixall">Welcome to Alatarji store</h6>
-						<div class="top-settings">
-							<div class="top-setting acc">
-								<span class="setting-anchor">My Account
-								</span>
-								<div class="top-dropDown">
-																			<a class="fixall drop-link" href="register.html">Register</a>
-										<a class="fixall drop-link" href="login.html">Login</a>
-																	</div>
-							</div>
-							<form class="top-setting curr form-currency" action="https://alatarji.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data">
-                                    <span class="setting-anchor"><small>Currency:</small>  SAR</span>
+		<header class="rd-header">
+	<div class="rd-util">
+		<div class="rd-wrap rd-util__row">
+			<div class="rd-util__side">
+				<div class="rd-pick"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3Z"/></svg><form class="rd-form form-language" action="https://alatarji.com/index.php?route=common/language/language" method="post" enctype="multipart/form-data">
+            <span class="setting-anchor">English</span>
+                    <div class="top-dropDown">
+                <a role="button" name="en-gb" class="fixall drop-link language-select">English</a>
+                <a role="button" name="ar" class="fixall drop-link language-select">عربي</a>
+            </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="product/category&path=91" />
+</form></div>
+				<div class="rd-pick"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><form class="rd-form form-currency" action="https://alatarji.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data">
+                                    <span class="setting-anchor">SAR</span>
                             <div class="top-dropDown">
                 <a role="button" name="AED" class="fixall drop-link currency-select"> AED</a>
                 <a role="button" name="BHD" class="fixall drop-link currency-select"> BHD</a>
@@ -116,51 +115,27 @@
             </div>
     <input type="hidden" name="code" value="" />
     <input type="hidden" name="redirect" value="https://alatarji.com/en/perfumes" />
-</form>
- 
-							<form class="top-setting lang form-language" action="https://alatarji.com/index.php?route=common/language/language" method="post" enctype="multipart/form-data">
-            <span class="setting-anchor">Language: <small>English</small></span>
-                    <div class="top-dropDown">
-                <a role="button" name="en-gb" class="fixall drop-link language-select">English</a>
-                <a role="button" name="ar" class="fixall drop-link language-select">عربي</a>
-            </div>
-    <input type="hidden" name="code" value="" />
-    <input type="hidden" name="redirect" value="product/category&path=91" />
-</form>
-
-
-						</div>
-					</div>
-				</div>
+</form></div>
 			</div>
-			<div class="sec-header">
-				<div class="container">
-					<div class="header">
-						<div class="logo-cont">
-							<a role="button" class="menu-icon fixall">
-								<span class="lnr lnr-menu"></span>
-							</a>
-							<a href="index.html" class="logo fixall">
-								<img src="../image/catalog/Logo/LOGO-3.webp" class="img-responsive">
-							</a>
-							<div class="cart dropdown mo-dropdown-cart">
-								<a role="button" class="cart-ico user-anchor mo-cart-icon fixall">
-									<span class="lnr lnr-cart"></span>
-									<span class="mo-count items-count ">0</span>
-								</a>
-															</div>
-						</div>
-
-
-						<div class="mo-search-form" id="search">
-	<input type="text" class="mo-search-input fixall" name="search" value="" placeholder="Search Word">
-	<button class="mo-search-btn fixall">
-		<span class="lnr lnr-magnifier"></span>
-	</button>
-    <div class="search_suggests"></div>
-</div>
-<div class="search_overlay"></div>
-<script>
+			<p class="rd-util__msg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><span>Free shipping for more than 299 SAR</span></p>
+			<div class="rd-util__side rd-util__side--end">
+				<a class="rd-util__link" href="track-order.html">Track order</a>
+				<a class="rd-util__link" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>Contact Us</span></a>
+			</div>
+		</div>
+	</div>
+	<div class="rd-main">
+		<div class="rd-wrap rd-main__row">
+			<button class="rd-burger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+			<a href="index.html" class="rd-logo"><img src="../image/catalog/Logo/LOGO-3.webp" alt="Alatarji"></a>
+			<div class="mo-search-form rd-search" id="search">
+				<span class="rd-search__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+				<input type="text" class="mo-search-input fixall" name="search" value="" placeholder="Search the store" aria-label="Search the store">
+				<button class="mo-search-btn fixall" type="button" aria-label="Search the store"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+				<div class="search_suggests"></div>
+			</div>
+			<div class="search_overlay"></div>
+			<script>
     $('.mo-search-input').on('keyup', function(){
         thisVal = $(this).val();
 
@@ -192,251 +167,14 @@
         $('.search_overlay').removeClass('open');
     })
 </script>
-
-						<div class="contact-links">
-							<a href="tel:+966502775989" class="contact-link fixall">
-								<span class="lnr lnr-phone-handset"></span>
-								<span class="contact-text">+966502775989</span>
-							</a>
-							<a href="mailto:info@alatarji.com" class="contact-link fixall">
-								<span class="lnr lnr-envelope"></span>
-								<span class="contact-text">info@alatarji.com</span>
-							</a>
-						</div>
-					</div>
+			<div class="rd-icons">
+				<div class="rd-acc">
+					<button class="rd-icon" type="button" aria-label="My Account" aria-haspopup="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+					<div class="rd-acc__menu"><strong>My Account</strong><a href="login.html">Login</a><a href="register.html">Register</a><a href="track-order.html">Track order</a></div>
 				</div>
-				<div class="navbar-cont">
-					<div class="container">
-						<div class="nav-flex">
-							<nav>
-                                <a href="index.html" class="nav-logo fixall">
-                                    <img src="../image/catalog/Logo/LOGO-3.webp" class="img-responsive">
-                                </a>
-								<span class="lnr lnr-cross close-menu"></span>
-								<ul class="mo-navbar fixall list-unstyled">
-										<li class="cats-li drop-btn">
-		<h6 class="cats-a fixall active">
-			<span class="lnr lnr-menu"></span>
-			Shop By Category
-		</h6>
-		<ul class="sub-ul fixall list-unstyled">
-												<li class="sub-li">
-						<a href="category.html" class="sub-a fixall">
-							White Friday Offers
-						</a>
-					</li>
-																<li class="sub-li sub2-btn">
-						<a href="category.html" class="sub-a fixall">
-							PERFUMES
-						</a>
-						<ul class="sub2-ul list-unstyled fixall">
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Men perfumes
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										WOMEN PERFUMES
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										PERFUMES FOR UNISEX
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Arabic perfumes
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Body Fresheners
-									</a>
-								</li>
-													</ul>
-					</li>
-																<li class="sub-li sub2-btn">
-						<a href="category.html" class="sub-a fixall">
-							Incense
-						</a>
-						<ul class="sub2-ul list-unstyled fixall">
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Incense stick
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										mabsous and maamoul
-									</a>
-								</li>
-													</ul>
-					</li>
-																<li class="sub-li sub2-btn">
-						<a href="category.html" class="sub-a fixall">
-							Perfume Oils &amp; Blends
-						</a>
-						<ul class="sub2-ul list-unstyled fixall">
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Rare Oud Oils
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Selected Oud Oils
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Amber
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Natural Rose
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Musk
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Arabic Mixes
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Oil Perfumes
-									</a>
-								</li>
-													</ul>
-					</li>
-																<li class="sub-li">
-						<a href="category.html" class="sub-a fixall">
-							The Trial Samples
-						</a>
-					</li>
-																<li class="sub-li sub2-btn">
-						<a href="category.html" class="sub-a fixall">
-							Body Lotions &amp; Creams
-						</a>
-						<ul class="sub2-ul list-unstyled fixall">
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Body Creams
-									</a>
-								</li>
-															<li class="sub-li">
-									<a href="category.html" class="sub-a fixall">
-										Body Lotion
-									</a>
-								</li>
-													</ul>
-					</li>
-																<li class="sub-li">
-						<a href="category.html" class="sub-a fixall">
-							Scented Candles
-						</a>
-					</li>
-																<li class="sub-li">
-						<a href="category.html" class="sub-a fixall">
-							HOME PERFUMES
-						</a>
-					</li>
-																<li class="sub-li">
-						<a href="category.html" class="sub-a fixall">
-							Featured Collections
-						</a>
-					</li>
-									</ul>
-	</li>
-
-									<li class="nav-li home-li separator-li">
-										<a href="index.html" class="nav-a fixall">Home</a>
-									</li>
-									<li class="nav-li separator-li">
-										<a href="special.html" class="nav-a fixall">
-											Special Offers
-										</a>
-									</li>
-									<li class="nav-li">
-										<a href="latest.html" class="nav-a fixall">
-											New Arrival
-										</a>
-									</li>
-									<li class="nav-li hidden-xs">
-										<a href="about.html" class="nav-a fixall">
-											About Us
-										</a>
-									</li>
-									<li class="nav-li hidden-xs">
-										<a href="contact.html" class="nav-a fixall">
-											Contact us
-										</a>
-									</li>
-									<li class="nav-li xs-li drop-btn">
-										<form class="top-setting lang form-language" action="https://alatarji.com/index.php?route=common/language/language" method="post" enctype="multipart/form-data">
-            <span class="setting-anchor">Language: <small>English</small></span>
-                    <div class="top-dropDown">
-                <a role="button" name="en-gb" class="fixall drop-link language-select">English</a>
-                <a role="button" name="ar" class="fixall drop-link language-select">عربي</a>
-            </div>
-    <input type="hidden" name="code" value="" />
-    <input type="hidden" name="redirect" value="product/category&path=91" />
-</form>
-
-
-									</li>
-									<li class="nav-li xs-li drop-btn">
-										<form class="top-setting curr form-currency" action="https://alatarji.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data">
-                                    <span class="setting-anchor"><small>Currency:</small>  SAR</span>
-                            <div class="top-dropDown">
-                <a role="button" name="AED" class="fixall drop-link currency-select"> AED</a>
-                <a role="button" name="BHD" class="fixall drop-link currency-select"> BHD</a>
-                <a role="button" name="KWD" class="fixall drop-link currency-select"> KWD</a>
-                <a role="button" name="SAR" class="fixall drop-link currency-select"> SAR</a>
-                <a role="button" name="OMR" class="fixall drop-link currency-select"> OMR</a>
-                <a role="button" name="QAR" class="fixall drop-link currency-select">QAR</a>
-            </div>
-    <input type="hidden" name="code" value="" />
-    <input type="hidden" name="redirect" value="https://alatarji.com/en/perfumes" />
-</form>
- 
-									</li>
-									<li class="nav-li xs-li drop-btn separator-li">
-										<a role="button" class="nav-a fixall">My Account</a>
-										<ul class="sub-ul fixall list-unstyled">
-																							<li class="sub-li">
-													<a href="register.html" class="sub-a fixall">
-														Register
-													</a>
-												</li>
-												<li class="sub-li">
-													<a href="login.html" class="sub-a fixall">
-														Login
-													</a>
-												</li>
-																					</ul>
-									</li>
-									<li class="nav-li">
-										<a href="track-order.html" class="nav-a fixall" style="color:#d02020">
-											Track order
-										</a>
-									</li>
-								</ul>
-							</nav>
-							<div class="cart dropdown mo-dropdown-cart">
-								<a role="button" class="user-anchor mo-cart-icon cart-ico fixall">
-									<span class="lnr lnr-cart"></span>
-									<span class="mo-text">Cart</span>
-									<span class="mo-count items-count ">0</span>
-								</a>
-								<ul class="dropdown-menu cartMenu">
+				<div class="cart dropdown mo-dropdown-cart">
+					<a role="button" class="cart-ico user-anchor rd-icon fixall" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="mo-count items-count ">0</span></a>
+					<ul class="dropdown-menu cartMenu">
 	<li class="sideCartHeader">
 		<h1>
 			Shopping Cart
@@ -451,12 +189,18 @@
 		</li>
 	</ul>
 <div class="sideCartOverlay"></div>
-							</div>
-						</div>
-					</div>
 				</div>
 			</div>
-		</header>
+		</div>
+	</div>
+	<div class="rd-menu" role="navigation" aria-label="Menu">
+		<div class="rd-wrap">
+			<div class="rd-menu__head"><img src="../image/catalog/Logo/LOGO-3.webp" alt=""><button class="rd-menu__close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+			<ul class="rd-menu__list"><li class="rd-mi"><a class="rd-ma" href="latest.html">New Arrivals</a></li><li class="rd-mi has-dd"><a class="rd-ma" href="category.html">Perfumes<svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><button class="rd-dd-toggle" type="button" aria-label="Perfumes"><svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="rd-dd"><li><a href="category.html">Men perfumes</a></li><li><a href="category.html">Women Perfumes</a></li><li><a href="category.html">Perfumes For Unisex</a></li><li><a href="category.html">Arabic perfumes</a></li><li><a href="category.html">Body Fresheners</a></li></ul></li><li class="rd-mi has-dd"><a class="rd-ma" href="category.html">Incense<svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><button class="rd-dd-toggle" type="button" aria-label="Incense"><svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="rd-dd"><li><a href="category.html">Incense stick</a></li><li><a href="category.html">mabsous and maamoul</a></li></ul></li><li class="rd-mi has-dd"><a class="rd-ma" href="category.html">Perfume Oils &amp; Blends<svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><button class="rd-dd-toggle" type="button" aria-label="Perfume Oils &amp; Blends"><svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="rd-dd"><li><a href="category.html">Rare Oud Oils</a></li><li><a href="category.html">Selected Oud Oils</a></li><li><a href="category.html">Amber</a></li><li><a href="category.html">Natural Rose</a></li><li><a href="category.html">Musk</a></li><li><a href="category.html">Arabic Mixes</a></li><li><a href="category.html">Oil Perfumes</a></li></ul></li><li class="rd-mi"><a class="rd-ma" href="category.html">The Trial Samples</a></li><li class="rd-mi has-dd"><a class="rd-ma" href="category.html">Body Lotions &amp; Creams<svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><button class="rd-dd-toggle" type="button" aria-label="Body Lotions &amp; Creams"><svg class="rd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="rd-dd"><li><a href="category.html">Body Creams</a></li><li><a href="category.html">Body Lotion</a></li></ul></li><li class="rd-mi"><a class="rd-ma" href="category.html">Scented Candles</a></li><li class="rd-mi"><a class="rd-ma" href="category.html">Home Perfumes</a></li><li class="rd-mi"><a class="rd-ma" href="category.html">Featured Collections</a></li><li class="rd-mi"><a class="rd-ma" href="about.html">About Us</a></li><li class="rd-mi rd-mi--offers"><a class="rd-ma" href="special.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>Special Offers</a></li><li class="rd-mi rd-mi--xs"><a class="rd-ma" href="category.html">White Friday Offers</a></li><li class="rd-mi rd-mi--xs"><a class="rd-ma" href="track-order.html">Track order</a></li><li class="rd-mi rd-mi--xs"><a class="rd-ma" href="contact.html">Contact Us</a></li></ul>
+		</div>
+	</div>
+	<div class="rd-menu-overlay"></div>
+</header>
 	
 <script>$(document).ready(function() { try {  wishlist.add("-1"); } catch(err){console.log(err.message);}});</script>
  <!-- Start breadcrumb -->
@@ -2228,141 +1972,15 @@ $(function(){
 	</div>
 </div>
 <!-- Start Footer -->
-<footer>
-	<div class="container">
-		<div class="footer">
-			<div class="row">
-				<div class="col-md-4">
-					<div class="footer-about">
-                        						<div class="footer-logo">
-							<img src="../image/catalog/Logo/LOGO-3.webp" class="img-responsive">
-						</div>
-                        
-						                            <p class="footer-text fixall">MISHAL MUZAFAR ATARJI factory is a name that combines ancient experience and modern technology in the manufacture of oud and oriental perfumes by selecting the best fragrances and mixing them perfectly to produce the authenticity of the past in designs that suit your tastes and aspirations.</p>
-                                                
-                        <div class="business-verification" style="margin-top: 15px">
-                            <img src="../image/payment/mc.png" alt="Ministry of Commerce">
-                            <div>
-                                <h5 style="">Commercial Register</h5>
-                                <p>7011989667</p>
-                            </div>
-                        </div>
-
-                        <a class="business-verification" href="https://drive.google.com/file/d/1Wa9WgdDwby_Y_VmGjrVsegbVB8A538KD/view?usp=sharing" target="_blank">
-                            <img src="../image/payment/vat.webp" alt="Ministry of Commerce">
-                            <div>
-                                <h5 style="">VAT Number</h5>
-                                <p>300251362700003</p>
-                            </div>
-                        </a>
-
-                        <div class="payment-methods-grid">
-                            <div class="payment-method-item">
-                                <img src="../image/payment/madeinksa.svg" alt="Made in KSA">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/mada.png" alt="Mada">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/cards.png" alt="Credit cards">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/madfu.webp" alt="Madfu">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/applepay.webp" alt="Applepay">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/tabby.png" alt="Tabby">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/tamara.png" alt="Tamara">
-                            </div>
-                            <div class="payment-method-item">
-                                <img src="../image/payment/cod.png" alt="Cash on delivery">
-                            </div>
-                            <a class="payment-method-item" href="https://drive.google.com/file/d/1rJ1M-5wIpGNNcDuKkK7R8MKJEb23Xm3N/view?usp=sharing" target="_blank">
-                                <img src="../image/payment/sbc.webp" alt="SBC">
-                            </a>
-                        </div>
-
-                        
-					</div>
-				</div>
-				<div class="col-md-2 col-sm-3">
-					<div class="nav-foot-cont">
-						<h4 class="foot-head fixall nav-foot-head">
-							Information
-						</h4>
-						<ul class="foot-nav fiall list-unstyled">
-															<li class="foot-li">
-									<a href="#" class="foot-a fixall">Privacy Policy</a>
-								</li>
-															<li class="foot-li">
-									<a href="vision-mission.html" class="foot-a fixall">Vision and Mission</a>
-								</li>
-															<li class="foot-li">
-									<a href="delivery.html" class="foot-a fixall">Shipping and Delivery</a>
-								</li>
-															<li class="foot-li">
-									<a href="our-history.html" class="foot-a fixall">Our History</a>
-								</li>
-															<li class="foot-li">
-									<a href="bank-accounts.html" class="foot-a fixall">Our bank accounts</a>
-								</li>
-															<li class="foot-li">
-									<a href="#" class="foot-a fixall">Return and exchange policy</a>
-								</li>
-															<li class="foot-li">
-									<a href="#" class="foot-a fixall">Terms &amp; Conditions of Use</a>
-								</li>
-															<li class="foot-li">
-									<a href="about.html" class="foot-a fixall">About Us</a>
-								</li>
-															<li class="foot-li">
-									<a href="factory.html" class="foot-a fixall">FACTORY</a>
-								</li>
-													</ul>
-					</div>
-				</div>
-				<div class="col-md-2 col-sm-3">
-					<div class="nav-foot-cont">
-						<h4 class="foot-head fixall nav-foot-head">
-							Customer Service
-						</h4>
-						<ul class="foot-nav fiall list-unstyled">
-							<li class="foot-li">
-								<a href="contact.html" class="foot-a fixall">Contact Us</a>
-							</li>
-							<li class="foot-li">
-								<a href="#" class="foot-a fixall">Returns</a>
-							</li>
-							<li class="foot-li">
-								<a href="#" class="foot-a fixall">Site Map</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6">
-					<div class="newsletter-cont">
-	<h4 class="foot-head fixall nav-foot-head">
-		Newsletter
-	</h4>
-	<div class="foot-nav">
-		<h6 class="news-subhead fixall">
-			To recieve latest products and offers
-		</h6>
-		<div class="news-form">
-			<div class="news-input-cont">
-				<input type="email" class="news-input fixall" placeholder="Enter your email">
-				<span class="mail-ico lnr lnr-envelope"></span>
+<footer class="rd-footer">
+	<div class="rd-fband">
+		<div class="rd-wrap rd-fband__row">
+			<div class="rd-fband__text"><h3>Be the first to know</h3><p>New arrivals, offers and stories from our Makkah factory. To recieve latest products and offers</p></div>
+			<div class="news-form rd-news">
+				<div class="news-input-cont"><span class="rd-news__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><input type="email" class="news-input fixall" placeholder="Enter your email" aria-label="Enter your email"></div>
+				<button class="news-btn subs-btn fixall" type="button">Subscribe</button>
 			</div>
-			<button class="news-btn subs-btn fixall">Subscribe</button>
-		</div>
-	</div>
-</div>
-
-<script>
+			<script>
     $('.subs-btn').on('click', function() {
         var emailpattern = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
         const emailInput = $(this).parent().find('input[type="email"]');
@@ -2450,29 +2068,36 @@ $(function(){
         }
     })
 </script>
-											<div class="social-cont">
-							<h4 class="foot-head fixall social-head">
-								Follow us
-							</h4>
-							<div class="socials">
-								                                    									<a href="https://www.facebook.com/m.alatarji" class="social fixall" target="_blank">
-										<i class="social_channel fab fa-facebook"></i>
-									</a>
-                                    								                                    									<a href="https://www.snapchat.com/add/alatarji" class="social fixall" target="_blank">
-										<i class="social_channel fab fa-snapchat"></i>
-									</a>
-                                    								                                    									<a href="https://www.instagram.com/alatarji/" class="social fixall" target="_blank">
-										<i class="social_channel fab fa-instagram"></i>
-									</a>
-                                    								                                    									<a href="https://x.com/MISHAL_ALATARJI" class="social fixall" target="_blank">
-										<i class="social_channel fab fa-twitter"></i>
-									</a>
-                                    								                                    								                                    									<a href="https://www.tiktok.com/@mishal.muzafar.atarji" class="social fixall" target="_blank">
-										<i class="social_channel fab fa-tiktok"></i>
-									</a>
-                                    															</div>
-						</div>
-						<style>
+		</div>
+	</div>
+	<div class="rd-fmain">
+		<div class="rd-wrap">
+			<div class="rd-fmain__top">
+				<a href="index.html" class="rd-flogo"><img src="../image/catalog/Logo/LOGO-3.webp" alt="Alatarji" loading="lazy"></a>
+				<div class="rd-fcontact">
+					<a href="contact.html">Contact Us</a>
+					<a href="tel:+966502775989" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>+966 50 277 5989</a>
+					<a href="mailto:info@alatarji.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>info@alatarji.com</a>
+				</div>
+				<div class="rd-socials"><a href="https://www.facebook.com/m.alatarji" target="_blank" rel="noopener" class="rd-social" aria-label="facebook"><i class="social_channel fab fa-facebook"></i></a><a href="https://www.snapchat.com/add/alatarji" target="_blank" rel="noopener" class="rd-social" aria-label="snapchat"><i class="social_channel fab fa-snapchat"></i></a><a href="https://www.instagram.com/alatarji/" target="_blank" rel="noopener" class="rd-social" aria-label="instagram"><i class="social_channel fab fa-instagram"></i></a><a href="https://x.com/MISHAL_ALATARJI" target="_blank" rel="noopener" class="rd-social" aria-label="twitter"><i class="social_channel fab fa-twitter"></i></a><a href="https://www.tiktok.com/@mishal.muzafar.atarji" target="_blank" rel="noopener" class="rd-social" aria-label="tiktok"><i class="social_channel fab fa-tiktok"></i></a></div>
+			</div>
+			<div class="rd-fcols">
+				<div class="rd-fcol"><h4>Shop</h4><ul><li><a href="latest.html">New Arrivals</a></li><li><a href="special.html">Special Offers</a></li><li><a href="category.html">Perfumes</a></li><li><a href="category.html">Incense</a></li><li><a href="category.html">Perfume Oils &amp; Blends</a></li><li><a href="category.html">The Trial Samples</a></li><li><a href="category.html">Body Lotions &amp; Creams</a></li><li><a href="category.html">Scented Candles</a></li></ul></div>
+				<div class="rd-fcol"><h4>Information</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="vision-mission.html">Vision and Mission</a></li><li><a href="delivery.html">Shipping and Delivery</a></li><li><a href="our-history.html">Our History</a></li><li><a href="bank-accounts.html">Our bank accounts</a></li><li><a href="#">Return and exchange policy</a></li><li><a href="#">Terms &amp; Conditions of Use</a></li><li><a href="about.html">About Us</a></li><li><a href="factory.html">Factory</a></li></ul></div>
+				<div class="rd-fcol"><h4>Customer Service</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Returns</a></li><li><a href="#">Site Map</a></li></ul></div>
+				<div class="rd-fcol rd-fcol--wa"><h4>Follow us</h4><a class="rd-wa" href="https://wa.me/966507772122" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>Talk to us on Whatsapp</a></div>
+			</div>
+			<div class="rd-fmain__trust">
+				<div class="rd-regs">
+					<div class="rd-reg"><img src="../image/payment/mc.png" alt="" loading="lazy"><span>Commercial Register<b>7011989667</b></span></div>
+					<a class="rd-reg" href="https://drive.google.com/file/d/1Wa9WgdDwby_Y_VmGjrVsegbVB8A538KD/view?usp=sharing" target="_blank" rel="noopener"><img src="../image/payment/vat.webp" alt="" loading="lazy"><span>VAT Number<b>300251362700003</b></span></a>
+				</div>
+				<div class="rd-pays" aria-label="Secure payment"><span class="rd-pay"><img src="../image/payment/madeinksa.svg" alt="Made in KSA" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/mada.png" alt="Mada" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/cards.png" alt="Credit cards" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/madfu.webp" alt="Madfu" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/applepay.webp" alt="Applepay" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/tabby.png" alt="Tabby" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/tamara.png" alt="Tamara" loading="lazy"></span><span class="rd-pay"><img src="../image/payment/cod.png" alt="Cash on delivery" loading="lazy"></span><a class="rd-pay" href="https://drive.google.com/file/d/1rJ1M-5wIpGNNcDuKkK7R8MKJEb23Xm3N/view?usp=sharing" target="_blank" rel="noopener"><img src="../image/payment/sbc.webp" alt="SBC" loading="lazy"></a></div>
+			</div>
+			<div class="rd-fmain__bottom"><span>© Meshaal Muzaffar Al Atraji Perfumes Store 2026</span><a href="#">Terms & Conditions of Use</a><span>Proudly made in Makkah</span></div>
+		</div>
+	</div>
+	<style>
 							.social_channel.fa-facebook:before {
 								content: "\f39e";
 							}
@@ -2483,30 +2108,6 @@ $(function(){
 								content: '\f2ac';
 							}
 						</style>
-					
-                                        <a href="https://wa.me/966507772122" target="_blank" class="whats fixall" style="margin-inline: auto;">
-                        <i class="fab fa-whatsapp"></i>
-
-                        Talk to us on Whatsapp
-                    </a>
-                    				</div>
-			</div>
-		</div>
-	</div>
-    
-        
-    
-	<div class="last-footer">
-		<div class="container">
-			<div class="last-footer-flex" style="justify-content:center">
-				<div class="copyright">
-					©
-					Meshaal Muzaffar Al Atraji Perfumes Store
-					2026
-				</div>
-							</div>
-		</div>
-	</div>
 </footer>
 
                 <style>
@@ -2573,6 +2174,7 @@ $(function(){
 </style>
 
 <script src="../catalog/view/theme/mk_theme/dist/js/sticky-aside.js?v=12"></script>
+<script src="../catalog/view/theme/mk_theme/dist/js/header.js?v=1"></script>
 </body>
 </html>
 
