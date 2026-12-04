@@ -221,3 +221,44 @@ footer .last-footer { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.
   #column-left .tf-filter .tf-list-filter-group > [class*="col-"]:last-child { position: sticky; bottom: 0; margin-top: auto; padding: 12px 0 16px; background: #fff; }
   #column-left .tf-filter .tf-filter-apply { display: block; height: 44px; margin: 0; font-size: 15px; font-weight: 700; }
 }
+
+/* ===== Colours: reference palette (almajed4oud). Client's Tajawal font and white footer icons stay. =====
+   page #fcf8f2 · header #fdf8f2 · accent #b59c7e · text #231f1e · headings #514639 · menu #4e4336
+   muted #766552 · sale price #e74b4b · sale badge #ec4b4b */
+:root {
+  --primary-color: #b59c7e; --primary-color-rgb: 181, 156, 126;
+  --secondery-color: #766552; --secondery-color-rgb: 118, 101, 82;
+  --text-color: #231f1e;
+}
+body { background-color: #fcf8f2; }
+
+/* header: accent top bar with light text, cream menu row (was grey) */
+.top-bar { background-color: #b59c7e; }
+.top-bar .welcome, .top-bar .top-setting .setting-anchor, .top-bar .top-setting.active .setting-anchor { color: #f4f0ec; }
+.header-message { background: #b59c7e; color: #fff; } /* phones: its own bar, like the reference top bar */
+@media (min-width: 768px) { .header-message { background: rgba(35, 31, 30, .35); } } /* over the top bar */
+.navbar-cont { background-color: #fdf8f2; border-color: rgba(181, 156, 126, .25); }
+.nav-a { color: #4e4336; }
+.nav-a:hover, .nav-a:focus { color: var(--primary-color); }
+.mo-cart-icon { background-color: transparent; }
+
+/* text */
+.sec-title, h1, .category-title { color: #514639; }
+.product .price { color: var(--text-color); }
+.product .prices:has(.old-price) .price { color: #e74b4b; }
+.product .old-price { color: rgba(0, 0, 0, .35); }
+.product .pro-label.off { background-color: #ec4b4b; }
+.product-prices:has(.old-price) .price { color: #e74b4b; }
+.product-prices .old-price { color: rgba(0, 0, 0, .35); }
+.price-hint { background-color: #ec4b4b; }
+.fltrs { background-color: rgba(181, 156, 126, .1); }
+
+/* footer: accent background, white text; social icons stay white */
+footer { background-color: #b59c7e; }
+footer .footer-text, footer .foot-a, footer .last-footer-flex, footer .news-form .mail-ico, footer .news-form .news-input::placeholder { color: #f8f8f8; }
+footer .foot-a:hover { color: #fff; }
+footer .news-form .news-input { border-color: rgba(255, 255, 255, .45); }
+footer .news-form .news-btn { color: #b59c7e; }
+footer .social { background-color: rgba(35, 31, 30, .18); color: #fff; }
+footer .last-footer { background-color: transparent; border-top-color: rgba(255, 255, 255, .25); }
+footer .business-verification, footer .payment-methods-grid { border-top-color: rgba(255, 255, 255, .25); }
