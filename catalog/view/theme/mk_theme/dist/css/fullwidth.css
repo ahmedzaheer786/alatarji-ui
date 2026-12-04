@@ -235,7 +235,7 @@ body { background-color: #fcf8f2; }
 .top-bar { background-color: #b59c7e; }
 .top-bar .welcome, .top-bar .top-setting .setting-anchor, .top-bar .top-setting.active .setting-anchor { color: #f4f0ec; }
 .header-message { background: #b59c7e; color: #fff; } /* phones: its own bar, like the reference top bar */
-@media (min-width: 768px) { .header-message { background: rgba(35, 31, 30, .35); } } /* over the top bar */
+@media (min-width: 768px) { .header-message { background: rgba(35, 31, 30, .68); } } /* over the brown top bar: dark enough to read as its own strip, menu still shows through */
 .navbar-cont { background-color: #fdf8f2; border-color: rgba(181, 156, 126, .25); }
 .nav-a { color: #4e4336; }
 .nav-a:hover, .nav-a:focus { color: var(--primary-color); }
@@ -326,3 +326,11 @@ html[dir=rtl] .cat-banner__img { left: 0; -webkit-mask-image: linear-gradient(to
 #column-left .tf-value-name { font-size: 14px; font-weight: 500; color: var(--text-color); }
 #column-left .tf-filter .tf-filter-group-header .tf-filter-group-title { color: var(--text-color); }
 #column-left .tf-filter-value.image input[type=checkbox] { display: block !important; } /* tf_filter hides it for image options */
+
+/* Soft colour glows at the screen edges behind the homepage sections (reference "section pattern"), CSS only */
+:is(.banners-sec, .products-slider-sec) { position: relative; overflow-x: clip; }
+:is(.banners-sec, .products-slider-sec)::before { content: ''; position: absolute; z-index: -1; top: 50%; left: -128px; width: 380px; height: 600px; transform: translateY(-50%); pointer-events: none;
+  background: radial-gradient(closest-side, rgba(247, 190, 160, .42), rgba(247, 190, 160, .16) 55%, transparent); }
+section:is(.banners-sec, .products-slider-sec):nth-of-type(3n)::before { left: auto; right: -128px;
+  background: radial-gradient(closest-side, rgba(200, 192, 210, .5), rgba(236, 210, 196, .25) 55%, transparent); }
+@media (max-width: 767px) { :is(.banners-sec, .products-slider-sec)::before { width: 220px; height: 380px; } }
