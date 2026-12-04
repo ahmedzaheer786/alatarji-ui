@@ -38,7 +38,7 @@
 
 		<script src="catalog/view/theme/mk_theme/lib/common.js" type="text/javascript"></script>
 		<link href="catalog/view/theme/mk_theme/dist/css/main.css" rel="stylesheet"/>
-		<link href="catalog/view/theme/mk_theme/dist/css/fullwidth.css?v=11" rel="stylesheet"/>
+		<link href="catalog/view/theme/mk_theme/dist/css/fullwidth.css?v=12" rel="stylesheet"/>
 
         <link rel="alternate" href="https://alatarji.com/en/latest" hreflang="en-gb"/>
 <link rel="alternate" href="https://alatarji.com/ar/latest" hreflang="ar"/>
@@ -47,7 +47,9 @@
 					<link href="https://alatarji.com/ar/latest" rel="canonical"/>
 					<link href="https://alatarji.com/ar/latest?page=2" rel="next"/>
 					<link href="image/catalog/atarjiicons/%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%B1%20800%20%D8%A8%D9%83%D8%B3%D9%84.webp" rel="icon"/>
-					</head>
+					
+					<script src="catalog/view/javascript/maza/tf_filter.js" type="text/javascript"></script>
+</head>
 	<body>
 
                     <!-- Google Tag Manager (noscript) -->
@@ -461,10 +463,337 @@
         </div>
     </section>
     <!-- End breadcrumb -->
+<section class="cat-banner"><img class="cat-banner__img" src="image/cachewebp/catalog/Logo/Amor%C3%A8a%20fragrance%20in%20warm%20ivory-2-1500x1500.webp" alt=""><div class="container"><p class="cat-banner__title">العروض المميزة</p></div></section>
+
 <div id="product-special" class="container">
 	<div class="row">
-									<div id="content" class="col-sm-12">
-			<h2>العروض المميزة</h2>
+									<div id="column-left" class="col-sm-3">
+    <div id="tf-filter-0" class="panel tf-filter panel-default">
+<div class="tf-filter-head">
+    <h4>فلترة البحث</h4>
+    <a class="tf-filter-close"><i class="fas fa-times"></i></a>
+</div>
+<div data-toggle="collapse" href="#tf-filter-content-0" class="panel-heading hidden-xs">
+  <h4 class="panel-title">فلترة البحث</h4>
+      <span data-tf-reset="all" data-toggle="tooltip" title="Clear all" class="tf-filter-reset hide text-danger"><i class="fa fa-times"></i></span>
+    <i class="fa fa-chevron-circle-down" aria-hidden="true"></i>
+</div>
+<div id="tf-filter-content-0" data-mz-base-z-index="99" class="collapse in tf-list-filter-group row">
+ 
+     <div class="tf-filter-group col-xs-12 col-sm-12 col-md-12 col-lg-12">
+    <div class="tf-filter-group-header " data-toggle="collapse" href="#tf-filter-panel-0-0">
+      <span class="tf-filter-group-title">السعر</span>
+                      <a data-tf-reset="price" data-toggle="tooltip" title="Clear" class="tf-filter-reset hide"><i class="fa fa-times"></i></a>
+                    <i class="lnr lnr-chevron-down toggle-icon"></i>
+    </div>
+    <div id="tf-filter-panel-0-0" class="collapse in" >
+      <div class="tf-filter-group-content">
+        <div data-role="rangeslider"></div>
+        <div class="inputs-grid">
+          <div class="input-cont"><input type="number" class="form-control" name="tf_fp[min]" value="23" min="23" max="168" /></div>
+          <div class="input-cont"><input type="number" class="form-control" name="tf_fp[max]" value="169" min="24" max="169" /></div>
+        </div>
+      </div>
+    </div>
+  </div>
+        
+   
+ 
+     <div class="tf-filter-group col-xs-12 col-sm-12 col-md-12 col-lg-12">
+    <div class="tf-filter-group-header " data-toggle="collapse" href="#tf-filter-panel-0-1">
+      <span class="tf-filter-group-title">الماركات</span>
+                              <a data-tf-reset="check" data-toggle="tooltip" title="Clear" class=" tf-filter-reset hide"><i class="fa fa-times"></i></a>
+            <i class="lnr lnr-chevron-down toggle-icon"></i>
+    </div>
+    <div id="tf-filter-panel-0-1" class="collapse in" >
+            <div class="tf-filter-group-content scroll brands-grid">
+       
+        <div class="form-check tf-filter-value custom-checkbox image">
+          <label class="form-check-label">
+             
+            <input type="checkbox" name="tf_fm" value="11" class="form-check-input" >
+             
+             
+            <img src="image/cachewebp/catalog/fav-40x40.webp" title="Alatarji" alt="Alatarji" />
+             
+                      </label>
+                  </div>
+                  </div>
+    </div>
+  </div>
+   
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+    <button class="btn btn-primary btn-block tf-filter-apply">تطبيق الفلترة</button>
+</div>
+</div>
+</div>
+<script>
+$(function(){
+
+    $('.filtersToggle, .tf-filter-apply, .tf-filter-close').on('click', function() {
+        $('.tf-filter').toggleClass('open');
+    });
+    
+    // Filter
+    var paginationContainer = $('#content').children('.row').last();
+    var productContainer = paginationContainer.prev();
+    
+    productContainer.css('position', 'relative');
+            
+    $('#tf-filter-0').tf_filter({
+        requestURL: "https://alatarji.com/ar/العطور?sub_category=1&_count_product=&_f_manufacturer=&_filter_require_category=&_f_custom=&_custom_require_category=&_tf_ajax=",
+        searchEl: $('.tf-filter-group-search input'),
+        ajax: true,
+        delay: true,
+        search_in_description: true,
+        countProduct: true,
+        sortBy: 'sort_order',
+        onParamChange: function(param){
+            $("#input-limit,#input-sort").find('option').each(function(){
+                var url = $(this).attr('value');
+                $(this).attr('value', modifyURLQuery(url, $.extend({}, param, {page: null})));
+            });
+            var currency = $('#form-currency input[name="redirect"]');
+            currency.val(modifyURLQuery(currency.val(), $.extend({}, param, {tf_fp: null, page: null})));
+            
+            // Show or hide reset all button
+            if($('.tf-filter-group [data-tf-reset]:not(.hide)').length){
+                $('[data-tf-reset="all"]').removeClass('hide');
+            } else {
+                $('[data-tf-reset="all"]').addClass('hide');
+            }
+        },
+        onInputChange: function(e){
+            var filter_group = $(e.target).closest('.tf-filter-group');
+            
+            var is_input_selected = false;
+            
+            // Hide Reset for Checkbox or radio
+            if(filter_group.find('input[type="checkbox"]:checked,input[type="radio"]:checked').length){
+                is_input_selected = true;
+            }
+            
+            // Hide Reset for price
+            if($(e.target).filter('[name="tf_fp[min]"],[name="tf_fp[max]"]').length){
+                if($('[name="tf_fp[min]"]').val() !== $('[name="tf_fp[min]"]').attr('min') || $('[name="tf_fp[max]"]').val() !== $('[name="tf_fp[max]"]').attr('max')){
+                    is_input_selected = true;
+                }
+            }
+            
+            // Hide reset for text
+            if($(e.target).filter('[type="text"]').val()){
+                is_input_selected = true;
+            }
+            
+            // Hide or show reset buton
+            if(is_input_selected){
+                filter_group.find('[data-tf-reset]').removeClass('hide');
+            } else {
+                filter_group.find('[data-tf-reset]').addClass('hide');
+            }
+        },
+        onReset: function(el_reset){
+            var type = $(el_reset).data('tf-reset');
+            
+            // Reset price
+            if(type === 'price' || type === 'all'){
+                price_slider.slider("values", [parseFloat(price_slider.slider("option", 'min')), parseFloat(price_slider.slider("option", 'max'))]);
+            }
+            
+            // Hide reset button
+            if($(el_reset).data('tf-reset') !== 'all'){
+                $(el_reset).addClass('hide');
+            } else {
+                $('[data-tf-reset]').addClass('hide');
+            }
+        },
+        onBeforeSend: function(){
+            productContainer.append('<div class="fa-3x tf-loader"><i class="fa fa-cog fa-spin"></i></div>');
+        },
+        onResult: function(json){
+            var content = $(json['content']).find('#content');
+            var products = content.children('.row').last().prev().html();
+            var pagination = content.children('.row').last().html();
+            
+            // Add result products to container
+            if(products){
+                $(productContainer).html(products);
+                
+                $('#list-view.active').click();
+                $('#grid-view.active').click();
+            } else {
+                $(productContainer).html("<div class='col-xs-12 text-center'>No products found!</div>");
+            }
+
+            // Add pagination to container
+            if(pagination){
+                $(paginationContainer).html(pagination);
+            } else {
+                $(paginationContainer).empty();
+            }
+        }
+    });
+    
+    // Price slider
+    var price_slider = $(".tf-filter [data-role='rangeslider']").slider({
+        range: true,
+        min: parseFloat($('[name="tf_fp[min]"]').attr('min')),
+        max: parseFloat($('[name="tf_fp[max]"]').attr('max')),
+        values: [parseFloat($('[name="tf_fp[min]"]').val()), parseFloat($('[name="tf_fp[max]"]').val())],
+        slide: function( event, ui ) {
+            $('[name="tf_fp[min]"]').val(ui.values[0]);
+            $('[name="tf_fp[max]"]').val(ui.values[1]);
+        },
+        change: function( event, ui ) {
+            // Hide Reset for price
+            if($('[name="tf_fp[min]"]').val() !== $('[name="tf_fp[min]"]').attr('min') || $('[name="tf_fp[max]"]').val() !== $('[name="tf_fp[max]"]').attr('max')){
+                $('[data-tf-reset="price"]').removeClass('hide');
+            } else {
+                $('[data-tf-reset="price"]').addClass('hide');
+            }
+            
+            // Trigger filter change
+            $('#tf-filter-0').change();
+        }
+    });
+    $('[name="tf_fp[min]"]').change(function(){
+        price_slider.slider("values", 0, $(this).val());
+    });
+    $('[name="tf_fp[max]"]').change(function(){
+        price_slider.slider("values", 1, $(this).val());
+    });
+    
+    // Show reset all button if filter is selected
+    if($('.tf-filter-group [data-tf-reset]:not(.hide)').length){
+        $('[data-tf-reset="all"]').removeClass('hide');
+    }
+    
+    // Fix z-index
+    $('.tf-filter-group .collapse').on('show.bs.collapse', function(){
+        var z_index = Number($('#tf-filter-content-0').data('mz-base-z-index')) + 1;
+        $(this).css('z-index', z_index);
+        $('#tf-filter-content-0').data('mz-base-z-index', z_index);
+    });
+});
+</script>
+<link href="catalog/view/theme/default/stylesheet/tf_filter.css" rel="stylesheet" media="screen" />
+    <aside class="acc-aside cats-aside">
+	<h3 class="aside-head fixall">
+		جميع الأقسام
+	</h3>
+	<ul class="acc-list list-unstyled fixall">
+									<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						عروض الجمعة البيضاء
+					</a>
+				</li>
+												<li class="acc-li active">
+					<a href="category.html" class="acc-a fixall">
+						العطور
+					</a>
+					<ul class="sub-acc-list list-unstyled fixall">
+													<li class="acc-li">
+								<a href="category.html" class="acc-a fixall">
+									--
+									العطور الرجالية
+								</a>
+							</li>
+													<li class="acc-li">
+								<a href="category.html" class="acc-a fixall">
+									--
+									العطور النسائية
+								</a>
+							</li>
+													<li class="acc-li">
+								<a href="category.html" class="acc-a fixall">
+									--
+									عطور للجنسين
+								</a>
+							</li>
+													<li class="acc-li">
+								<a href="category.html" class="acc-a fixall">
+									--
+									العطور العربية
+								</a>
+							</li>
+													<li class="acc-li">
+								<a href="category.html" class="acc-a fixall">
+									--
+									معطرات الجسم
+								</a>
+							</li>
+											</ul>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						البخور
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						الدهون العطرية والمخلطات
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						العينات التجريبية
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						لوشن وكريمات الجسم
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						الشموع المعطرة
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						عطور منزلية
+					</a>
+				</li>
+												<li class="acc-li">
+					<a href="category.html" class="acc-a fixall">
+						المجموعات المميزة
+					</a>
+				</li>
+						</ul>
+</aside>
+
+  </div>
+
+									<div id="content" class="col-sm-9">
+<div class="category-title">
+				<h2>العروض المميزة</h2>
+                <div class="xsFltrBtns">
+                    <div class="dropdown sortMenuWrapper">
+                        <a class="sortToggle" data-toggle="dropdown">
+                            <i class="fas fa-sort"></i> ترتيب
+                        </a>
+                        <ul class="dropdown-menu sortMenu pull-right">
+                                                            <li>
+                                    <a href="special.html" class="">الإسم من أ - ي</a>
+                                </li>
+                                                            <li>
+                                    <a href="special.html" class="">الإسم من ي - أ</a>
+                                </li>
+                                                            <li>
+                                    <a href="special.html" class="">حسب السعر (منخفض &gt; مرتفع)</a>
+                                </li>
+                                                            <li>
+                                    <a href="special.html" class="">حسب السعر (مرتفع &gt; منخفض)</a>
+                                </li>
+                                                            <li>
+                                    <a href="special.html" class="">تقييم (مرتفع)</a>
+                                </li>
+                                                    </ul>
+                    </div>
+                    <a class="filtersToggle"><i class="fas fa-filter"></i> فلترة</a>
+                </div>
+			</div>
+
 							<div class="fltrs hidden-xs">
 	<div class="view-icos">
 		<span class="view-ico grid-view active">
@@ -4848,6 +5177,7 @@
     }
 </style>
 
+<script src="catalog/view/theme/mk_theme/dist/js/sticky-aside.js?v=12"></script>
 </body>
 </html>
 

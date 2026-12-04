@@ -144,7 +144,6 @@ footer .foot-head { font-size: 15px; margin-bottom: 16px; }
 footer .foot-li { margin-bottom: 8px; }
 footer .foot-a { font-size: 13px; opacity: .8; }
 footer .foot-a:hover { opacity: 1; }
-footer .news-input-cont, footer .news-input { border-radius: 9999px; }
 footer .news-btn { border-radius: 9999px; margin-top: 12px; }
 footer .social { border-radius: 50%; }
 footer .whats { border-radius: 9999px; }
@@ -257,8 +256,72 @@ body { background-color: #fcf8f2; }
 footer { background-color: #b59c7e; }
 footer .footer-text, footer .foot-a, footer .last-footer-flex, footer .news-form .mail-ico, footer .news-form .news-input::placeholder { color: #f8f8f8; }
 footer .foot-a:hover { color: #fff; }
-footer .news-form .news-input { border-color: rgba(255, 255, 255, .45); }
 footer .news-form .news-btn { color: #b59c7e; }
 footer .social { background-color: rgba(35, 31, 30, .18); color: #fff; }
 footer .last-footer { background-color: transparent; border-top-color: rgba(255, 255, 255, .25); }
 footer .business-verification, footer .payment-methods-grid { border-top-color: rgba(255, 255, 255, .25); }
+
+/* Footer newsletter: outlined pill field with the mail icon inside (theme draws only a bottom line) */
+footer .news-form .news-input { height: 48px; padding: 0 20px; padding-inline-start: 48px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 9999px; background: rgba(255, 255, 255, .12); color: #fff; }
+footer .news-form .news-input:focus { border-color: #fff; background: rgba(255, 255, 255, .18); }
+html[dir=ltr] footer .news-form .mail-ico { left: 18px; }
+html[dir=rtl] footer .news-form .mail-ico { right: 18px; }
+footer .news-form .news-btn { height: 48px; font-size: 16px; font-weight: 700; }
+
+/* ===== Listing pages (category, new arrivals, special offers) like the reference ===== */
+/* banner under the breadcrumb (placeholder art until the client sends category banners, reference ratio 5:1) */
+.cat-banner { position: relative; overflow: hidden; height: clamp(160px, 20vw, 342px); margin-bottom: 32px; background: #f0dfdb; }
+.cat-banner__img { position: absolute; top: 0; height: 100%; width: auto; aspect-ratio: 1; object-fit: cover; }
+html[dir=ltr] .cat-banner__img { right: 0; -webkit-mask-image: linear-gradient(to right, transparent, #000 35%); mask-image: linear-gradient(to right, transparent, #000 35%); }
+html[dir=rtl] .cat-banner__img { left: 0; -webkit-mask-image: linear-gradient(to left, transparent, #000 35%); mask-image: linear-gradient(to left, transparent, #000 35%); }
+.cat-banner .container { position: relative; height: 100%; display: flex; align-items: center; }
+.cat-banner__title { margin: 0; max-width: 60%; font-size: clamp(30px, 5vw, 72px); font-weight: 700; line-height: 1.1; color: #514639; }
+
+/* title row with the Filter | Sort pill (theme's phone toolbar, shown everywhere) */
+.category-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.category-title h2 { margin: 0; font-size: 20px; font-weight: 700; color: var(--text-color); }
+.category-title .xsFltrBtns { display: flex !important; align-items: center; gap: 4px; padding: 4px; border-radius: 100px; background: #908272; }
+.xsFltrBtns .sortToggle, .xsFltrBtns .filtersToggle { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 20px; margin: 0 !important; border-radius: 9999px; color: #fff; font-size: 14px; font-weight: 500; cursor: pointer; transition: background .2s; }
+.xsFltrBtns .sortToggle:hover, .xsFltrBtns .filtersToggle:hover, .xsFltrBtns .sortToggle:focus, .xsFltrBtns .filtersToggle:focus { color: #fff; background: rgba(255, 255, 255, .15); }
+.row:has(.tf-filter.open) .xsFltrBtns .filtersToggle { background: var(--primary-color); }
+.category-title .sortMenu { margin-top: 8px; padding: 8px 0; border: 0; border-radius: 12px; box-shadow: 0 10px 30px rgba(35, 31, 30, .12); }
+.category-title .sortMenu > li > a { padding: 8px 16px; color: #4b5563; }
+.category-title .sortMenu > li > a:hover, .category-title .sortMenu > li > a.active { color: var(--text-color); background: rgba(181, 156, 126, .1); }
+.fltrs .fltrs-cont { display: none; } /* sorting moved to the pill */
+
+/* sidebar hidden until Filter is pressed (desktop/tablet); products take the full width, 3 columns when open */
+@media (min-width: 768px) {
+  #column-left:has(.tf-filter):not(:has(.tf-filter.open)) { display: none !important; } /* theme forces display:block !important */
+  .row:has(> #column-left .tf-filter:not(.open)) > #content { width: 100%; }
+}
+@media (min-width: 992px) {
+  .row:has(> #column-left .tf-filter.open) > #content :is(.products-cats-grid, .products-grid) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .row:has(> #column-left .tf-filter:not(.open)) > #content :is(.products-cats-grid, .products-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* filter widgets: 20px rounded checkboxes, accent fill when checked (reference s-filters-checkbox) */
+#column-left .cats-aside .aside-head { display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
+#column-left .cats-aside .aside-head .toggle-icon { position: relative; width: 12px; height: 12px; }
+#column-left .cats-aside .aside-head .toggle-icon::before,
+#column-left .cats-aside .aside-head .toggle-icon::after { content: ''; position: absolute; left: 0; top: 5px; width: 12px; height: 2px; border-radius: 2px; background: var(--text-color); transition: transform .2s; }
+#column-left .cats-aside .aside-head .toggle-icon::after { transform: rotate(90deg) scaleX(0); }
+#column-left .cats-aside.is-collapsed .aside-head .toggle-icon::after { transform: rotate(90deg); }
+#column-left .cats-aside.is-collapsed :is(.cats-search, .acc-list, .cats-more) { display: none !important; }
+#column-left .cats-search { height: 42px; margin-bottom: 16px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; }
+#column-left .cats-more { display: block; margin-top: 8px; font-size: 14px; color: var(--primary-color); }
+#column-left .cats-more[hidden], #column-left .acc-li[hidden] { display: none; }
+#column-left .cats-aside .acc-a { display: flex; align-items: center; gap: 12px; padding: 0; margin-bottom: 12px; font-size: 14px; font-weight: 500; color: var(--text-color); }
+#column-left .cats-aside .sub-acc-list { margin: 0 0 4px; padding-inline-start: 32px; border: 0; }
+#column-left .cats-aside .sub-acc-list .acc-a { font-size: 14px; font-weight: 400; padding: 0; }
+#column-left .cats-aside .acc-a::before,
+#column-left .tf-filter-value input[type=checkbox] { content: ''; flex: none; width: 20px; height: 20px; margin: 0; border: 1px solid #e5e7eb; border-radius: 6px; background: #fff center / 12px no-repeat; -webkit-appearance: none; appearance: none; position: static; opacity: 1; cursor: pointer; }
+#column-left .cats-aside .acc-li.active > .acc-a::before,
+#column-left .tf-filter-value input[type=checkbox]:checked { border-color: var(--primary-color); background-color: var(--primary-color); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5l3 3 6-7'/%3E%3C/svg%3E"); }
+#column-left .cats-aside .acc-li.active > .acc-a { font-weight: 700; }
+#column-left .brands-grid { display: block; }
+#column-left .tf-filter-value.image { margin: 0 0 12px; }
+#column-left .tf-filter-value.image .form-check-label { display: flex; align-items: center; gap: 12px; width: auto; height: auto; padding: 0; border: 0; border-radius: 0; overflow: visible; cursor: pointer; }
+#column-left .tf-filter-value.image img { width: 32px; height: 32px; object-fit: contain; border: 1px solid #ececec; border-radius: 6px; background: #fff; }
+#column-left .tf-value-name { font-size: 14px; font-weight: 500; color: var(--text-color); }
+#column-left .tf-filter .tf-filter-group-header .tf-filter-group-title { color: var(--text-color); }
+#column-left .tf-filter-value.image input[type=checkbox] { display: block !important; } /* tf_filter hides it for image options */
