@@ -262,8 +262,9 @@ footer .last-footer { background-color: transparent; border-top-color: rgba(255,
 footer .business-verification, footer .payment-methods-grid { border-top-color: rgba(255, 255, 255, .25); }
 
 /* Footer newsletter: outlined pill field with the mail icon inside (theme draws only a bottom line) */
-footer .news-form .news-input { height: 48px; padding: 0 20px; padding-inline-start: 48px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 9999px; background: rgba(255, 255, 255, .12); color: #fff; }
+footer .news-form .news-input { box-sizing: border-box; height: 48px; padding: 4px 20px 0; padding-inline-start: 48px; line-height: 44px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 9999px; background: rgba(255, 255, 255, .12); color: #fff; }
 footer .news-form .news-input:focus { border-color: #fff; background: rgba(255, 255, 255, .18); }
+footer .news-form .mail-ico { font-size: 18px; line-height: 1; transform: translateY(calc(-50% - 2px)); }
 html[dir=ltr] footer .news-form .mail-ico { left: 18px; }
 html[dir=rtl] footer .news-form .mail-ico { right: 18px; }
 footer .news-form .news-btn { height: 48px; font-size: 16px; font-weight: 700; }
