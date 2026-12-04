@@ -321,10 +321,10 @@ body.fixedHeader, body.fixedHeader_lg { padding-top: 0 !important; }
 .rd-header.is-stuck .rd-main__row { min-height: 70px; }
 .rd-header.is-stuck .rd-logo img { height: 44px; }
 
-@media (max-width: 1199px) {
-  .rd-ma { padding: 0 8px; font-size: 13px; }
+@media (max-width: 1499px) {
+  .rd-ma { padding: 0 9px; font-size: 13px; }
 }
-@media (max-width: 991px) {
+@media (max-width: 1199px) { /* tablets and phones: compact header + drawer menu */
   .rd-util__row { grid-template-columns: auto 1fr; min-height: 38px; }
   .rd-util__msg { justify-content: flex-end; font-size: 13px; }
   .rd-util__side--end { display: none; }
@@ -419,8 +419,7 @@ body.fixedHeader, body.fixedHeader_lg { padding-top: 0 !important; }
 }
 @media (max-width: 600px) {
   .rd-fband__row { padding-top: 40px; padding-bottom: 40px; }
-  .rd-news { flex-direction: column; }
-  .rd-footer .rd-news .news-btn { width: 100%; }
+  .rd-footer .rd-news .news-btn { padding: 0 22px; }
   .rd-fmain__top { flex-direction: column; align-items: flex-start; }
   .rd-fcols { gap: 26px 16px; }
   .rd-fmain__bottom { flex-direction: column; }
@@ -537,3 +536,46 @@ html[dir=rtl] .rd-chips--center .rd-chip::after { content: "‹"; }
   .rd-legacy__foot { flex-direction: column; gap: 10px; text-align: center; }
   .rd-join__box { padding: 72px 20px; }
 }
+
+/* ---------- fixes round 2c ---------- */
+/* newsletter: input, icon and button on one line (old theme gave the button a 20px top margin) */
+.rd-news { align-items: center; }
+.rd-news .news-input-cont { height: 54px; }
+.rd-footer .rd-news .news-input { display: block; margin: 0; }
+.rd-footer .rd-news .news-btn { margin: 0 !important; }
+.rd-news__ico { top: 0; bottom: 0; align-items: center; transform: none; }
+/* discount / soon ribbon: flush in the photo's top corner, same on every card */
+.rd-home .product .labels, .rd-list .product .labels { top: 0 !important; left: auto; right: auto; inset-inline-start: 0 !important; gap: 0; }
+.rd-home .product .pro-label, .rd-list .product .pro-label { margin: 0; padding: 0 12px; line-height: 28px; }
+html[dir=ltr] :is(.rd-home, .rd-list) .product .pro-label { border-radius: 0 0 10px 0; }
+html[dir=rtl] :is(.rd-home, .rd-list) .product .pro-label { border-radius: 0 0 0 10px; }
+html[dir=ltr] :is(.rd-home, .rd-list) .product .pro-label:first-child { border-radius: 16px 0 10px 0; }
+html[dir=rtl] :is(.rd-home, .rd-list) .product .pro-label:first-child { border-radius: 0 16px 0 10px; }
+/* category arches: no frame line, clean zoom */
+.rd-arch__img { box-shadow: none; isolation: isolate; transform: translateZ(0); }
+.rd-arch__img::after { display: none; }
+.rd-arch:focus { outline: 0; }
+.rd-arch:focus-visible .rd-arch__img { box-shadow: 0 0 0 2px var(--rd-gold); }
+/* space before the footer on every page (the homepage ends with its own dark band) */
+.rd-footer { margin-top: 80px; }
+body:has(.rd-home) .rd-footer { margin-top: 0; }
+/* pagination */
+.rd-pager { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 48px 0 0; }
+.rd-pager .pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; }
+.rd-pager .pagination > li { display: block; }
+.rd-pager .pagination > li > a, .rd-pager .pagination > li > span { float: none; display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; margin: 0; padding: 0 12px; border: 1px solid var(--rd-line); border-radius: 999px !important; background: #fff; color: var(--rd-oud); font-size: 15px; font-weight: 700; line-height: 1; transition: background .2s, color .2s, border-color .2s; }
+.rd-pager .pagination > li > a:hover, .rd-pager .pagination > li > a:focus { border-color: var(--rd-gold); background: var(--rd-sand); color: var(--rd-oud); }
+.rd-pager .pagination > .active > span, .rd-pager .pagination > .active > span:hover { border-color: var(--rd-oud); background: var(--rd-oud); color: #fff; }
+.rd-pager .pg-arrow { padding: 0; }
+.rd-pager .pg-arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+html[dir=rtl] .rd-pager .pg-arrow svg { transform: scaleX(-1); }
+.rd-pager__info { color: var(--rd-muted); font-size: 14px; }
+@media (max-width: 767px) {
+  .rd-footer { margin-top: 56px; }
+  .rd-pager .pagination > li > a, .rd-pager .pagination > li > span { min-width: 40px; height: 40px; }
+}
+
+/* the desktop bar keeps About Us in the drawer/footer only, so the menu always fits one line */
+@media (min-width: 1200px) { .rd-mi--drawer { display: none; } }
+/* card video playing: the photo becomes the small corner thumbnail again (card rule above made it full size) */
+:is(.rd-home, .rd-list) .product .product-img:has(.product-video.is-playing) img { width: 56px; height: 56px; bottom: 10px; top: auto; inset-inline-start: 10px; left: auto; transform: none; border-radius: 14px; }
