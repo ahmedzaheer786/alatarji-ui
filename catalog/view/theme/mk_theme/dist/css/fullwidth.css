@@ -72,7 +72,9 @@ html[dir=ltr] .product .pro-label:first-child { border-radius: 16px 0 8px 0; }
 
 /* Product card video (reference: video fills the image, small rounded thumbnail in the corner) */
 .product-img { position: relative; }
-.product-img:has(.product-video) { aspect-ratio: 1; }
+/* square box, photo fills it edge to edge (listing photos are 232px; wider cards on full-width pages scale them up) */
+.product-img, .product .product-img { aspect-ratio: 1; border: 0; } /* theme adds a 1px border below 992px */
+.product-img > img { width: 100%; height: 100%; object-fit: cover; }
 .product-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s; pointer-events: none; }
 .product-video.is-playing { opacity: 1; }
 .product-img:has(.product-video.is-playing) img {
