@@ -676,3 +676,5 @@ body #information-contact #contact-form .form-control { border-color: #e6e6e6; b
 body #information-contact #contact-form .form-control:focus { border-color: #111; }
 body .info-list > li { border-color: #e6e6e6; background: #fff; }
 .rd-join__box { color: #fff; }
+/* footer links on black: hover stays readable (theme a:hover turned the VAT link black) */
+.rd-footer a.rd-reg:hover, .rd-footer a.rd-reg:focus, .rd-footer a.rd-pay:hover { color: #bdbdbd; text-decoration: none; }

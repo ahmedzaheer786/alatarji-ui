@@ -26,8 +26,8 @@
       watchOverflow: true,
       navigation: { nextEl: sec.querySelector('.rd-head .rd-next'), prevEl: sec.querySelector('.rd-head .rd-prev') },
       breakpoints: reels
-        ? { 0: { slidesPerView: 1.6, spaceBetween: 12 }, 600: { slidesPerView: 2.6, spaceBetween: 16 }, 992: { slidesPerView: 4, spaceBetween: 24 }, 1200: { slidesPerView: 5, spaceBetween: 24 } }
-        : { 0: { slidesPerView: 1.7, spaceBetween: 12 }, 600: { slidesPerView: 2.5, spaceBetween: 16 }, 992: { slidesPerView: 3, spaceBetween: 24 }, 1200: { slidesPerView: 4, spaceBetween: 24 } }
+        ? { 0: { slidesPerView: 2, spaceBetween: 12 }, 600: { slidesPerView: 3, spaceBetween: 16 }, 992: { slidesPerView: 4, spaceBetween: 24 }, 1200: { slidesPerView: 5, spaceBetween: 24 } }
+        : { 0: { slidesPerView: 2, spaceBetween: 12 }, 600: { slidesPerView: 3, spaceBetween: 16 }, 992: { slidesPerView: 3, spaceBetween: 24 }, 1200: { slidesPerView: 4, spaceBetween: 24 } }
     });
 
     var tabs = sec.querySelectorAll('.rd-tab');

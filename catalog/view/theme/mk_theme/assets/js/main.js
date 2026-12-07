@@ -125,11 +125,11 @@ $(document).ready(function () {
         },
         breakpoints: {
             0: {
-                slidesPerView: 2.2,
+                slidesPerView: 2,
                 spaceBetween: 10
             },
             480: {
-                slidesPerView: 2.5,
+                slidesPerView: 3,
                 spaceBetween: 23
             },
             992: {
