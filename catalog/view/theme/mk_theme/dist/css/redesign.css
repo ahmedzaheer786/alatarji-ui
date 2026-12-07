@@ -660,3 +660,19 @@ html[dir=rtl] .rd-cat-hero__box::after { background: linear-gradient(270deg, rgb
   .rd-cat-hero__text { justify-content: flex-end; padding: 0 16px 24px; }
   .rd-cat-hero .rd-chips { padding: 0 16px; margin-top: 16px; }
 }
+/* old theme colours (fullwidth.css variables) in black & white too: Sort/Filter pill, info and contact pages */
+:root { --primary-color: #111; --primary-color-rgb: 17, 17, 17; --secondery-color: #3d3d3d; --secondery-color-rgb: 61, 61, 61; }
+body #information-information #content { --i-head: #111; --i-body: #4a4a4a; --i-muted: #8a8a8a; --i-card: #f5f5f5; --i-brown: #6b6b6b; }
+body #information-contact .contact-method { background: #f5f5f5; }
+body #information-contact #contact-form .control-label, body #information-contact .contact-text a { color: #111; }
+body #information-contact .contact-text strong { color: #8a8a8a; }
+/* the full-width banner carries the page title: drop the old title card under it */
+body:has(.rd-page-hero) .info-hero, body:has(.rd-page-hero) #information-contact #content > h1 { display: none; }
+body .category-title .xsFltrBtns { background: #111; }
+body .fltrs { background: #f5f5f5; }
+.sec-title, h1, .category-title, .nav-a { color: #111; }
+body #information-contact .contact-method > i { background: #111; }
+body #information-contact #contact-form .form-control { border-color: #e6e6e6; background: #fff; }
+body #information-contact #contact-form .form-control:focus { border-color: #111; }
+body .info-list > li { border-color: #e6e6e6; background: #fff; }
+.rd-join__box { color: #fff; }
