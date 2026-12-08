@@ -794,3 +794,16 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
   .rd-icons { justify-content: flex-end; }
   .rd-logo { margin: 0; }
 }
+/* phones: section heads stay tidy (client: long Arabic titles broke onto two lines and "View all" wrapped) */
+@media (max-width: 767px) {
+  .rd-title { font-size: 20px; line-height: 1.35; }
+  .rd-head { gap: 12px; }
+  .rd-head__text { min-width: 0; }
+  .rd-link { flex-shrink: 0; white-space: nowrap; }
+}
+/* phones: category card arrow sits on the photo corner so the name gets the full card width */
+@media (max-width: 767px) {
+  .rd-tile__foot { position: relative; padding: 14px 12px 16px; }
+  .rd-tile__name { width: 100%; font-size: 14px; line-height: 1.4; }
+  .rd-tile__go { position: absolute; top: -22px; inset-inline-end: 10px; width: 42px; height: 42px; border: 3px solid #fff; }
+}
