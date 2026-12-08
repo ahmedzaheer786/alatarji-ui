@@ -21,7 +21,7 @@
 
   [].forEach.call(document.querySelectorAll('.rd-home .rd-rail'), function (rail) {
     var sec = rail.closest('.rd-sec');
-    var reels = rail.classList.contains('rd-rail--reels') || rail.classList.contains('rd-rail--cats');
+    var reels = rail.classList.contains('rd-rail--reels');
     var swiper = new Swiper(rail.querySelector('.swiper-container'), {
       watchOverflow: true,
       navigation: { nextEl: sec.querySelector('.rd-head .rd-next'), prevEl: sec.querySelector('.rd-head .rd-prev') },
