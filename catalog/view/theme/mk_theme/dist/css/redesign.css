@@ -868,3 +868,7 @@ html[dir=rtl] .rd-join__img { -webkit-mask-image: linear-gradient(to left, trans
 .rd-cxc__no { direction: ltr; unicode-bidi: isolate; }
 .rd-heritage__title { text-align: start; }
 @media (max-width: 767px) { .rd-cxa__p::after { background: rgba(0,0,0,.7); } }
+/* banner slider: edge to edge */
+.rd-bslider > .container { max-width: none; width: 100%; padding: 0; }
+.rd-bslider .swiper-container, .rd-bslider .rd-banner { border-radius: 0; }
+.rd-bslider .rd-banner img { transform: none !important; }
