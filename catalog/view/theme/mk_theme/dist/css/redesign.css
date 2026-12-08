@@ -787,3 +787,10 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
 .rd-menu__head img { height: 64px; }
 .rd-flogo img { height: 110px; }
 .rd-tile__img img { mix-blend-mode: multiply; }
+/* phones: logo centred between the menu button and the icons (client) */
+@media (max-width: 767px) {
+  .rd-burger, .rd-icons { flex: 1 1 0; }
+  .rd-burger { justify-content: flex-start; border-radius: 0; }
+  .rd-icons { justify-content: flex-end; }
+  .rd-logo { margin: 0; }
+}
