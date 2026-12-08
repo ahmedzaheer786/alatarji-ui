@@ -47,23 +47,3 @@
   });
 })();
 
-// Shop by category options: hovering or focusing an item makes it (and its stage image) the active one.
-// Phones: the first tap on a closed panel opens it, the second follows the link.
-(function () {
-  [].forEach.call(document.querySelectorAll('[data-cx]'), function (box) {
-    function show(i) {
-      [].forEach.call(box.querySelectorAll('[data-i]'), function (el) { el.classList.toggle('is-active', el.dataset.i === i); });
-    }
-    [].forEach.call(box.querySelectorAll('a[data-i]'), function (a) {
-      a.addEventListener('mouseenter', function () { show(a.dataset.i); });
-      a.addEventListener('focus', function () { show(a.dataset.i); });
-      // touch: emulated mouseenter fires before click, so remember the state at pointerdown
-      var wasOpen = true;
-      a.addEventListener('pointerdown', function (e) { wasOpen = e.pointerType === 'mouse' || a.classList.contains('is-active'); });
-      a.addEventListener('click', function (e) {
-        if (!wasOpen && !a.classList.contains('rd-cxb__row')) { e.preventDefault(); show(a.dataset.i); }
-        wasOpen = true;
-      });
-    });
-  });
-})();
