@@ -16,7 +16,7 @@
   if (bs) new Swiper(bs.querySelector('.swiper-container'), {
     loop: true, speed: 600, autoplay: { delay: 5000, disableOnInteraction: false },
     pagination: { el: bs.querySelector('.rd-bslider__dots'), clickable: true },
-    breakpoints: { 0: { slidesPerView: 1, spaceBetween: 12 }, 768: { slidesPerView: 2, spaceBetween: 16 } }
+    slidesPerView: 1, spaceBetween: 16
   });
 
   [].forEach.call(document.querySelectorAll('.rd-home .rd-rail'), function (rail) {
