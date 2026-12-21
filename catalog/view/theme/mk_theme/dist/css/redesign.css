@@ -173,7 +173,7 @@ html[dir=rtl] .rd-ticker__track { animation-name: rd-ticker-rtl; }
   .rd-head { margin-bottom: 20px; }
   .rd-head .rd-nav { display: none; }
   .rd-link { margin: 0; font-size: 14px; }
-  .rd-hero .swiper-slide { max-height: none; }
+  .rd-hero .swiper-slide { max-height: none; aspect-ratio: 4 / 3; } /* centre 1300px safe zone of the 2560x1010 banners */
   .rd-hero__bar { bottom: 12px; padding: 6px 14px; font-size: 12px; }
   .rd-hero__bar .rd-nav { display: none; }
   .rd-hero__dots .swiper-pagination-bullet { width: 24px; }
