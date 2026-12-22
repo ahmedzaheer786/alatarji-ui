@@ -807,3 +807,6 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
   .rd-tile__name { width: 100%; font-size: 14px; line-height: 1.4; }
   .rd-tile__go { position: absolute; top: -22px; inset-inline-end: 10px; width: 42px; height: 42px; border: 3px solid #fff; }
 }
+/* Heritage: client's single designed image (751x867) in place of the photo collage */
+.rd-heritage__media--single { padding: 0; }
+.rd-heritage__media--single .rd-heritage__big { aspect-ratio: 751 / 867; }
