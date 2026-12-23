@@ -173,9 +173,7 @@ html[dir=rtl] .rd-ticker__track { animation-name: rd-ticker-rtl; }
   .rd-head { margin-bottom: 20px; }
   .rd-head .rd-nav { display: none; }
   .rd-link { margin: 0; font-size: 14px; }
-  .rd-hero__bar { position: static; justify-content: center; padding: 8px 14px; border-radius: 0; background: none; font-size: 12px; } /* below the banner so nothing covers the art */
-  .rd-hero__bar .rd-nav { display: none; }
-  .rd-hero__dots .swiper-pagination-bullet { width: 24px; }
+  .rd-hero__bar { display: none; } /* client: no counter or dots under the banner on phones; autoplay keeps running */
   .rd-arches { grid-template-columns: repeat(8, 42%); gap: 14px; }
   .rd-arch__name { font-size: 15px; margin-top: 10px; }
   .rd-banners__grid, .rd-banners--grid .rd-banners__grid { grid-template-columns: 1fr; gap: 14px; }
