@@ -816,5 +816,5 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
 .rd-cat-hero__box--banner .rd-cat-hero__media img { object-position: center; }
 .rd-cat-hero__box--banner .rd-cat-hero__text { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 767px) {
-  .rd-cat-hero__box--banner { min-height: 0; aspect-ratio: 4 / 3; } /* centre crop keeps the banner title */
+  .rd-cat-hero__box--banner { min-height: 0; } /* whole banner on phones too, no crop */
 }
