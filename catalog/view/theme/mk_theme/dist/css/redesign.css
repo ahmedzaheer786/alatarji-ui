@@ -38,7 +38,7 @@ html[dir=rtl] .rd-nav .lnr { transform: scaleX(-1); }
 
 /* 1. hero: edge to edge, banner art at its own ratio (nothing cropped) */
 .rd-hero { position: relative; background: var(--rd-oud); }
-.rd-hero .swiper-slide { aspect-ratio: 1140 / 450; max-height: calc(100vh - 120px); }
+.rd-hero .swiper-slide { aspect-ratio: 2560 / 1010; } /* whole banner, no crop (client art uses the full width) */
 .rd-hero__slide, .rd-hero__slide img { display: block; width: 100%; height: 100%; }
 .rd-hero__slide img { object-fit: cover; }
 .rd-hero__bar { position: absolute; inset-inline-end: max(24px, calc((100% - 1272px) / 2)); bottom: 24px; z-index: 2; display: flex; align-items: center; gap: 14px; padding: 8px 8px 8px 20px; border-radius: 999px; background: rgba(35,31,30,.45); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: rgba(255,255,255,.75); font-size: 14px; }
@@ -173,9 +173,7 @@ html[dir=rtl] .rd-ticker__track { animation-name: rd-ticker-rtl; }
   .rd-head { margin-bottom: 20px; }
   .rd-head .rd-nav { display: none; }
   .rd-link { margin: 0; font-size: 14px; }
-  .rd-hero .swiper-slide { max-height: none; aspect-ratio: 4 / 3; } /* centre 1300px safe zone of the 2560x1010 banners */
-  .rd-hero__slide--text-end img { object-position: 90% 50%; } /* banner text sits right of centre: shift the phone crop so it stays visible */
-  .rd-hero__bar { bottom: 12px; padding: 6px 14px; font-size: 12px; }
+  .rd-hero__bar { position: static; justify-content: center; padding: 8px 14px; border-radius: 0; background: none; font-size: 12px; } /* below the banner so nothing covers the art */
   .rd-hero__bar .rd-nav { display: none; }
   .rd-hero__dots .swiper-pagination-bullet { width: 24px; }
   .rd-arches { grid-template-columns: repeat(8, 42%); gap: 14px; }
