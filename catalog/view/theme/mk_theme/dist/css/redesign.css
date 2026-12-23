@@ -174,6 +174,7 @@ html[dir=rtl] .rd-ticker__track { animation-name: rd-ticker-rtl; }
   .rd-head .rd-nav { display: none; }
   .rd-link { margin: 0; font-size: 14px; }
   .rd-hero .swiper-slide { max-height: none; aspect-ratio: 4 / 3; } /* centre 1300px safe zone of the 2560x1010 banners */
+  .rd-hero__slide--text-end img { object-position: 90% 50%; } /* banner text sits right of centre: shift the phone crop so it stays visible */
   .rd-hero__bar { bottom: 12px; padding: 6px 14px; font-size: 12px; }
   .rd-hero__bar .rd-nav { display: none; }
   .rd-hero__dots .swiper-pagination-bullet { width: 24px; }
@@ -810,3 +811,12 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
 /* Heritage: client's single designed image (751x867) in place of the photo collage */
 .rd-heritage__media--single { padding: 0; }
 .rd-heritage__media--single .rd-heritage__big { aspect-ratio: 751 / 867; }
+
+/* Category pages with the client's designed 2560x1010 banner: show it as-is (its own title), no overlay text or shade */
+.rd-cat-hero__box--banner { min-height: 0; aspect-ratio: 2560 / 1010; }
+.rd-cat-hero__box--banner::after { display: none; }
+.rd-cat-hero__box--banner .rd-cat-hero__media img { object-position: center; }
+.rd-cat-hero__box--banner .rd-cat-hero__text { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 767px) {
+  .rd-cat-hero__box--banner { min-height: 0; aspect-ratio: 4 / 3; } /* centre crop keeps the banner title */
+}
