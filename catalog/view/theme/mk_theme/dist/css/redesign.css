@@ -816,3 +816,10 @@ html[dir=rtl] .rd-tile__go svg { transform: scaleX(-1); }
 @media (max-width: 767px) {
   .rd-cat-hero__box--banner { min-height: 0; } /* whole banner on phones too, no crop */
 }
+
+/* Client banners, 2026-12-24: join banner shown whole; category banners keep their own height (e.g. 2560x750) */
+.rd-join--banner { padding: 72px 0 0; }
+.rd-join--banner img { display: block; width: 100%; height: auto; }
+.rd-cat-hero__box--banner { aspect-ratio: auto; }
+.rd-cat-hero__box--banner .rd-cat-hero__media, .rd-cat-hero__box--banner .rd-cat-hero__media img { position: static; height: auto; }
+@media (max-width: 767px) { .rd-join--banner { padding-top: 48px; } }
